@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_465a330c2a4b2aa2a4aa23d03359d805 {
+                    position: relative;
+                    width: 100.0vw;
+                    height: 100.0vh;
+
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>/*
+ * Glyphicons Halflings -- the icon font used by folium's default Awesome Markers
+ * (Icon(prefix="glyphicon")). Extracted from Bootstrap 3's glyphicon rules only.
+ *
+ * folium previously loaded netdna's bootstrap-glyphicons.css, which despite its
+ * name ships a full Bootstrap-3 base stylesheet (normalize reset + global `body`
+ * rules) that leaked onto the host page (GH-1820). This file provides just the
+ * @font-face and .glyphicon/.glyphicon-* rules needed for the markers, with no
+ * page-wide side effects. Font files are served from jsDelivr.
+ */
+@font-face{font-family:'Glyphicons Halflings';src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot');src:url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.eot?#iefix') format('embedded-opentype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.woff') format('woff'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.ttf') format('truetype'),url('https://cdn.jsdelivr.net/npm/bootstrap@3.3.7/fonts/glyphicons-halflings-regular.svg#glyphicons-halflingsregular') format('svg');}.glyphicon{position:relative;top:1px;display:inline-block;font-family:'Glyphicons Halflings';font-style:normal;font-weight:normal;line-height:1;-webkit-font-smoothing:antialiased;}
+.glyphicon-asterisk:before{content:"\2a";}
+.glyphicon-plus:before{content:"\2b";}
+.glyphicon-euro:before{content:"\20ac";}
+.glyphicon-minus:before{content:"\2212";}
+.glyphicon-cloud:before{content:"\2601";}
+.glyphicon-envelope:before{content:"\2709";}
+.glyphicon-pencil:before{content:"\270f";}
+.glyphicon-glass:before{content:"\e001";}
+.glyphicon-music:before{content:"\e002";}
+.glyphicon-search:before{content:"\e003";}
+.glyphicon-heart:before{content:"\e005";}
+.glyphicon-star:before{content:"\e006";}
+.glyphicon-star-empty:before{content:"\e007";}
+.glyphicon-user:before{content:"\e008";}
+.glyphicon-film:before{content:"\e009";}
+.glyphicon-th-large:before{content:"\e010";}
+.glyphicon-th:before{content:"\e011";}
+.glyphicon-th-list:before{content:"\e012";}
+.glyphicon-ok:before{content:"\e013";}
+.glyphicon-remove:before{content:"\e014";}
+.glyphicon-zoom-in:before{content:"\e015";}
+.glyphicon-zoom-out:before{content:"\e016";}
+.glyphicon-off:before{content:"\e017";}
+.glyphicon-signal:before{content:"\e018";}
+.glyphicon-cog:before{content:"\e019";}
+.glyphicon-trash:before{content:"\e020";}
+.glyphicon-home:before{content:"\e021";}
+.glyphicon-file:before{content:"\e022";}
+.glyphicon-time:before{content:"\e023";}
+.glyphicon-road:before{content:"\e024";}
+.glyphicon-download-alt:before{content:"\e025";}
+.glyphicon-download:before{content:"\e026";}
+.glyphicon-upload:before{content:"\e027";}
+.glyphicon-inbox:before{content:"\e028";}
+.glyphicon-play-circle:before{content:"\e029";}
+.glyphicon-repeat:before{content:"\e030";}
+.glyphicon-refresh:before{content:"\e031";}
+.glyphicon-list-alt:before{content:"\e032";}
+.glyphicon-flag:before{content:"\e034";}
+.glyphicon-headphones:before{content:"\e035";}
+.glyphicon-volume-off:before{content:"\e036";}
+.glyphicon-volume-down:before{content:"\e037";}
+.glyphicon-volume-up:before{content:"\e038";}
+.glyphicon-qrcode:before{content:"\e039";}
+.glyphicon-barcode:before{content:"\e040";}
+.glyphicon-tag:before{content:"\e041";}
+.glyphicon-tags:before{content:"\e042";}
+.glyphicon-book:before{content:"\e043";}
+.glyphicon-print:before{content:"\e045";}
+.glyphicon-font:before{content:"\e047";}
+.glyphicon-bold:before{content:"\e048";}
+.glyphicon-italic:before{content:"\e049";}
+.glyphicon-text-height:before{content:"\e050";}
+.glyphicon-text-width:before{content:"\e051";}
+.glyphicon-align-left:before{content:"\e052";}
+.glyphicon-align-center:before{content:"\e053";}
+.glyphicon-align-right:before{content:"\e054";}
+.glyphicon-align-justify:before{content:"\e055";}
+.glyphicon-list:before{content:"\e056";}
+.glyphicon-indent-left:before{content:"\e057";}
+.glyphicon-indent-right:before{content:"\e058";}
+.glyphicon-facetime-video:before{content:"\e059";}
+.glyphicon-picture:before{content:"\e060";}
+.glyphicon-map-marker:before{content:"\e062";}
+.glyphicon-adjust:before{content:"\e063";}
+.glyphicon-tint:before{content:"\e064";}
+.glyphicon-edit:before{content:"\e065";}
+.glyphicon-share:before{content:"\e066";}
+.glyphicon-check:before{content:"\e067";}
+.glyphicon-move:before{content:"\e068";}
+.glyphicon-step-backward:before{content:"\e069";}
+.glyphicon-fast-backward:before{content:"\e070";}
+.glyphicon-backward:before{content:"\e071";}
+.glyphicon-play:before{content:"\e072";}
+.glyphicon-pause:before{content:"\e073";}
+.glyphicon-stop:before{content:"\e074";}
+.glyphicon-forward:before{content:"\e075";}
+.glyphicon-fast-forward:before{content:"\e076";}
+.glyphicon-step-forward:before{content:"\e077";}
+.glyphicon-eject:before{content:"\e078";}
+.glyphicon-chevron-left:before{content:"\e079";}
+.glyphicon-chevron-right:before{content:"\e080";}
+.glyphicon-plus-sign:before{content:"\e081";}
+.glyphicon-minus-sign:before{content:"\e082";}
+.glyphicon-remove-sign:before{content:"\e083";}
+.glyphicon-ok-sign:before{content:"\e084";}
+.glyphicon-question-sign:before{content:"\e085";}
+.glyphicon-info-sign:before{content:"\e086";}
+.glyphicon-screenshot:before{content:"\e087";}
+.glyphicon-remove-circle:before{content:"\e088";}
+.glyphicon-ok-circle:before{content:"\e089";}
+.glyphicon-ban-circle:before{content:"\e090";}
+.glyphicon-arrow-left:before{content:"\e091";}
+.glyphicon-arrow-right:before{content:"\e092";}
+.glyphicon-arrow-up:before{content:"\e093";}
+.glyphicon-arrow-down:before{content:"\e094";}
+.glyphicon-share-alt:before{content:"\e095";}
+.glyphicon-resize-full:before{content:"\e096";}
+.glyphicon-resize-small:before{content:"\e097";}
+.glyphicon-exclamation-sign:before{content:"\e101";}
+.glyphicon-gift:before{content:"\e102";}
+.glyphicon-leaf:before{content:"\e103";}
+.glyphicon-eye-open:before{content:"\e105";}
+.glyphicon-eye-close:before{content:"\e106";}
+.glyphicon-warning-sign:before{content:"\e107";}
+.glyphicon-plane:before{content:"\e108";}
+.glyphicon-random:before{content:"\e110";}
+.glyphicon-comment:before{content:"\e111";}
+.glyphicon-magnet:before{content:"\e112";}
+.glyphicon-chevron-up:before{content:"\e113";}
+.glyphicon-chevron-down:before{content:"\e114";}
+.glyphicon-retweet:before{content:"\e115";}
+.glyphicon-shopping-cart:before{content:"\e116";}
+.glyphicon-folder-close:before{content:"\e117";}
+.glyphicon-folder-open:before{content:"\e118";}
+.glyphicon-resize-vertical:before{content:"\e119";}
+.glyphicon-resize-horizontal:before{content:"\e120";}
+.glyphicon-hdd:before{content:"\e121";}
+.glyphicon-bullhorn:before{content:"\e122";}
+.glyphicon-certificate:before{content:"\e124";}
+.glyphicon-thumbs-up:before{content:"\e125";}
+.glyphicon-thumbs-down:before{content:"\e126";}
+.glyphicon-hand-right:before{content:"\e127";}
+.glyphicon-hand-left:before{content:"\e128";}
+.glyphicon-hand-up:before{content:"\e129";}
+.glyphicon-hand-down:before{content:"\e130";}
+.glyphicon-circle-arrow-right:before{content:"\e131";}
+.glyphicon-circle-arrow-left:before{content:"\e132";}
+.glyphicon-circle-arrow-up:before{content:"\e133";}
+.glyphicon-circle-arrow-down:before{content:"\e134";}
+.glyphicon-globe:before{content:"\e135";}
+.glyphicon-tasks:before{content:"\e137";}
+.glyphicon-filter:before{content:"\e138";}
+.glyphicon-fullscreen:before{content:"\e140";}
+.glyphicon-dashboard:before{content:"\e141";}
+.glyphicon-heart-empty:before{content:"\e143";}
+.glyphicon-link:before{content:"\e144";}
+.glyphicon-phone:before{content:"\e145";}
+.glyphicon-usd:before{content:"\e148";}
+.glyphicon-gbp:before{content:"\e149";}
+.glyphicon-sort:before{content:"\e150";}
+.glyphicon-sort-by-alphabet:before{content:"\e151";}
+.glyphicon-sort-by-alphabet-alt:before{content:"\e152";}
+.glyphicon-sort-by-order:before{content:"\e153";}
+.glyphicon-sort-by-order-alt:before{content:"\e154";}
+.glyphicon-sort-by-attributes:before{content:"\e155";}
+.glyphicon-sort-by-attributes-alt:before{content:"\e156";}
+.glyphicon-unchecked:before{content:"\e157";}
+.glyphicon-expand:before{content:"\e158";}
+.glyphicon-collapse-down:before{content:"\e159";}
+.glyphicon-collapse-up:before{content:"\e160";}
+.glyphicon-log-in:before{content:"\e161";}
+.glyphicon-flash:before{content:"\e162";}
+.glyphicon-log-out:before{content:"\e163";}
+.glyphicon-new-window:before{content:"\e164";}
+.glyphicon-record:before{content:"\e165";}
+.glyphicon-save:before{content:"\e166";}
+.glyphicon-open:before{content:"\e167";}
+.glyphicon-saved:before{content:"\e168";}
+.glyphicon-import:before{content:"\e169";}
+.glyphicon-export:before{content:"\e170";}
+.glyphicon-send:before{content:"\e171";}
+.glyphicon-floppy-disk:before{content:"\e172";}
+.glyphicon-floppy-saved:before{content:"\e173";}
+.glyphicon-floppy-remove:before{content:"\e174";}
+.glyphicon-floppy-save:before{content:"\e175";}
+.glyphicon-floppy-open:before{content:"\e176";}
+.glyphicon-credit-card:before{content:"\e177";}
+.glyphicon-transfer:before{content:"\e178";}
+.glyphicon-cutlery:before{content:"\e179";}
+.glyphicon-header:before{content:"\e180";}
+.glyphicon-compressed:before{content:"\e181";}
+.glyphicon-earphone:before{content:"\e182";}
+.glyphicon-phone-alt:before{content:"\e183";}
+.glyphicon-tower:before{content:"\e184";}
+.glyphicon-stats:before{content:"\e185";}
+.glyphicon-sd-video:before{content:"\e186";}
+.glyphicon-hd-video:before{content:"\e187";}
+.glyphicon-subtitles:before{content:"\e188";}
+.glyphicon-sound-stereo:before{content:"\e189";}
+.glyphicon-sound-dolby:before{content:"\e190";}
+.glyphicon-sound-5-1:before{content:"\e191";}
+.glyphicon-sound-6-1:before{content:"\e192";}
+.glyphicon-sound-7-1:before{content:"\e193";}
+.glyphicon-copyright-mark:before{content:"\e194";}
+.glyphicon-registration-mark:before{content:"\e195";}
+.glyphicon-cloud-download:before{content:"\e197";}
+.glyphicon-cloud-upload:before{content:"\e198";}
+.glyphicon-tree-conifer:before{content:"\e199";}
+.glyphicon-tree-deciduous:before{content:"\e200";}
+.glyphicon-briefcase:before{content:"\1f4bc";}
+.glyphicon-calendar:before{content:"\1f4c5";}
+.glyphicon-pushpin:before{content:"\1f4cc";}
+.glyphicon-paperclip:before{content:"\1f4ce";}
+.glyphicon-camera:before{content:"\1f4f7";}
+.glyphicon-lock:before{content:"\1f512";}
+.glyphicon-bell:before{content:"\1f514";}
+.glyphicon-bookmark:before{content:"\1f516";}
+.glyphicon-fire:before{content:"\1f525";}
+.glyphicon-wrench:before{content:"\1f527";}
+</style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_465a330c2a4b2aa2a4aa23d03359d805" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_465a330c2a4b2aa2a4aa23d03359d805 = L.map(
+                "map_465a330c2a4b2aa2a4aa23d03359d805",
+                {
+                    center: [0.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 1,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_7aec0f1e3839849bdb6d0b7457b7154d = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Source: Esri, i-cubed, USDA, USGS, AEX, GeoEye, Getmapping, Aerogrid, IGN, IGP, UPR-EGP, and the GIS User Community",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_7aec0f1e3839849bdb6d0b7457b7154d.addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+            var circle_marker_7f901fe70120f20ab26eb44e14062646 = L.circleMarker(
+                [51.668, 176.678],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_7fd9e7b1b32a35e5a34bb891835a7725 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_54449253ebe66c608bcc1d2402e97fd5 = $(`<div id="html_54449253ebe66c608bcc1d2402e97fd5" style="width: 100.0%; height: 100.0%;">         <b>272 km ESE of Attu Station, Alaska</b><br>         Magnitude: 4<br>         Depth: 4.6 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xurzgj" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_7fd9e7b1b32a35e5a34bb891835a7725.setContent(html_54449253ebe66c608bcc1d2402e97fd5);
+            
+        
+
+        circle_marker_7f901fe70120f20ab26eb44e14062646.bindPopup(popup_7fd9e7b1b32a35e5a34bb891835a7725)
+        ;
+
+        
+    
+    
+            var circle_marker_574f9386319315cf05e06f86c18a8bcb = L.circleMarker(
+                [51.714, 176.908],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_3fbc391affc2c74502f4a4b7272c0230 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fae3083c32431f0e6ed49e20c8f857bb = $(`<div id="html_fae3083c32431f0e6ed49e20c8f857bb" style="width: 100.0%; height: 100.0%;">         <b>283 km ESE of Attu Station, Alaska</b><br>         Magnitude: 4<br>         Depth: 3.8 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuqztc" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_3fbc391affc2c74502f4a4b7272c0230.setContent(html_fae3083c32431f0e6ed49e20c8f857bb);
+            
+        
+
+        circle_marker_574f9386319315cf05e06f86c18a8bcb.bindPopup(popup_3fbc391affc2c74502f4a4b7272c0230)
+        ;
+
+        
+    
+    
+            var circle_marker_237060974a101874bb6e4e684027cd9c = L.circleMarker(
+                [51.3852, -176.5381],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.2, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_f37eef6fe29c26cb7bd82014469b6e28 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_eb5d173cfc3b5edff262d9453b68145d = $(`<div id="html_eb5d173cfc3b5edff262d9453b68145d" style="width: 100.0%; height: 100.0%;">         <b>54 km S of Adak, Alaska</b><br>         Magnitude: 4.1<br>         Depth: 38.456 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uevw" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_f37eef6fe29c26cb7bd82014469b6e28.setContent(html_eb5d173cfc3b5edff262d9453b68145d);
+            
+        
+
+        circle_marker_237060974a101874bb6e4e684027cd9c.bindPopup(popup_f37eef6fe29c26cb7bd82014469b6e28)
+        ;
+
+        
+    
+    
+            var circle_marker_de0e750c552a880754d08623683dea22 = L.circleMarker(
+                [18.6065, -68.8956],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.44, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_68c4b44d86f930b4a23cc42acfde1732 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0264f4d4392f7b805e5679f9e08bfa66 = $(`<div id="html_0264f4d4392f7b805e5679f9e08bfa66" style="width: 100.0%; height: 100.0%;">         <b>9 km ENE of Guaymate, Dominican Republic</b><br>         Magnitude: 4.22<br>         Depth: 124 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/pr2026335000" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_68c4b44d86f930b4a23cc42acfde1732.setContent(html_0264f4d4392f7b805e5679f9e08bfa66);
+            
+        
+
+        circle_marker_de0e750c552a880754d08623683dea22.bindPopup(popup_68c4b44d86f930b4a23cc42acfde1732)
+        ;
+
+        
+    
+    
+            var circle_marker_38cd963ec70693bdcc760d0036b2106f = L.circleMarker(
+                [51.9876, 177.437],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.6, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_a7db31c258205cf9479ad2821c700f78 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_166dd348375aafe479350d34ac4aaeea = $(`<div id="html_166dd348375aafe479350d34ac4aaeea" style="width: 100.0%; height: 100.0%;">         <b>Rat Islands, Aleutian Islands, Alaska</b><br>         Magnitude: 4.8<br>         Depth: 9.219 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_a7db31c258205cf9479ad2821c700f78.setContent(html_166dd348375aafe479350d34ac4aaeea);
+            
+        
+
+        circle_marker_38cd963ec70693bdcc760d0036b2106f.bindPopup(popup_a7db31c258205cf9479ad2821c700f78)
+        ;
+
+        
+    
+    
+            var circle_marker_4779d3dcbe33e343e3cdabbb40050115 = L.circleMarker(
+                [5.3481, -76.3128],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.2, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_380d83e5d52954eac9b58dc084962ba9 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_493ece08cf0d78982582fba3673f5dc1 = $(`<div id="html_493ece08cf0d78982582fba3673f5dc1" style="width: 100.0%; height: 100.0%;">         <b>13 km ESE of Bagadó, Colombia</b><br>         Magnitude: 4.6<br>         Depth: 111.631 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu0" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_380d83e5d52954eac9b58dc084962ba9.setContent(html_493ece08cf0d78982582fba3673f5dc1);
+            
+        
+
+        circle_marker_4779d3dcbe33e343e3cdabbb40050115.bindPopup(popup_380d83e5d52954eac9b58dc084962ba9)
+        ;
+
+        
+    
+    
+            var circle_marker_5abee0c573cf844438395e8402e51b38 = L.circleMarker(
+                [43.1443, 146.819],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_c4a7d59b04d377d824b4b2363d367594 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_fc63290b90590f55e4562b7e113a1946 = $(`<div id="html_fc63290b90590f55e4562b7e113a1946" style="width: 100.0%; height: 100.0%;">         <b>73 km S of Shikotan, Russia</b><br>         Magnitude: 4.5<br>         Depth: 46.902 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetq" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_c4a7d59b04d377d824b4b2363d367594.setContent(html_fc63290b90590f55e4562b7e113a1946);
+            
+        
+
+        circle_marker_5abee0c573cf844438395e8402e51b38.bindPopup(popup_c4a7d59b04d377d824b4b2363d367594)
+        ;
+
+        
+    
+    
+            var circle_marker_999137424935bf7b6956f8768ca5b5a6 = L.circleMarker(
+                [51.664, 176.903],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.6, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_4b679d1e1833f566acc198a2e6809ccf = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_532d784dade0780bea49ef5d54c0a82d = $(`<div id="html_532d784dade0780bea49ef5d54c0a82d" style="width: 100.0%; height: 100.0%;">         <b>285 km ESE of Attu Station, Alaska</b><br>         Magnitude: 4.3<br>         Depth: 14.2 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtwqxk" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_4b679d1e1833f566acc198a2e6809ccf.setContent(html_532d784dade0780bea49ef5d54c0a82d);
+            
+        
+
+        circle_marker_999137424935bf7b6956f8768ca5b5a6.bindPopup(popup_4b679d1e1833f566acc198a2e6809ccf)
+        ;
+
+        
+    
+    
+            var circle_marker_4d25f1758eef7091dd8e257b2f7a789c = L.circleMarker(
+                [0.1998, 121.4886],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.6, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_dfd23768540d18c2627c9856e24911de = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_42a43c834b92089e7b915470927fbbb5 = $(`<div id="html_42a43c834b92089e7b915470927fbbb5" style="width: 100.0%; height: 100.0%;">         <b>179 km WSW of Gorontalo, Indonesia</b><br>         Magnitude: 4.8<br>         Depth: 186.324 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_dfd23768540d18c2627c9856e24911de.setContent(html_42a43c834b92089e7b915470927fbbb5);
+            
+        
+
+        circle_marker_4d25f1758eef7091dd8e257b2f7a789c.bindPopup(popup_dfd23768540d18c2627c9856e24911de)
+        ;
+
+        
+    
+    
+            var circle_marker_eb0e6723b05ebd7c6e42859d5e883b8a = L.circleMarker(
+                [51.668, 176.743],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.6, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_616612a2030c7e425173d2dfa6d78bd1 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_646d9f564e530e498953f844555b7fba = $(`<div id="html_646d9f564e530e498953f844555b7fba" style="width: 100.0%; height: 100.0%;">         <b>275 km ESE of Attu Station, Alaska</b><br>         Magnitude: 4.3<br>         Depth: 6.9 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtuyld" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_616612a2030c7e425173d2dfa6d78bd1.setContent(html_646d9f564e530e498953f844555b7fba);
+            
+        
+
+        circle_marker_eb0e6723b05ebd7c6e42859d5e883b8a.bindPopup(popup_616612a2030c7e425173d2dfa6d78bd1)
+        ;
+
+        
+    
+    
+            var circle_marker_d0810575808881a2342dc66faa86eb0d = L.circleMarker(
+                [17.819, -61.5965],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.8, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_408e290d132b02e65dff681ef69efb8e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d78b980dae563d12bc89da882e1b8f15 = $(`<div id="html_d78b980dae563d12bc89da882e1b8f15" style="width: 100.0%; height: 100.0%;">         <b>31 km NE of Codrington, Antigua and Barbuda</b><br>         Magnitude: 4.4<br>         Depth: 28.524 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetn" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_408e290d132b02e65dff681ef69efb8e.setContent(html_d78b980dae563d12bc89da882e1b8f15);
+            
+        
+
+        circle_marker_d0810575808881a2342dc66faa86eb0d.bindPopup(popup_408e290d132b02e65dff681ef69efb8e)
+        ;
+
+        
+    
+    
+            var circle_marker_7e83ada271429accaf426f02f6cbb7bc = L.circleMarker(
+                [33.472, 46.867],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.8, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_5d5002f4fc75371fb971baf6c2d74278 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_be4e700ea1dbc964a4250ecc63310f5c = $(`<div id="html_be4e700ea1dbc964a4250ecc63310f5c" style="width: 100.0%; height: 100.0%;">         <b>45 km ESE of Īlām, Iran</b><br>         Magnitude: 4.9<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_5d5002f4fc75371fb971baf6c2d74278.setContent(html_be4e700ea1dbc964a4250ecc63310f5c);
+            
+        
+
+        circle_marker_7e83ada271429accaf426f02f6cbb7bc.bindPopup(popup_5d5002f4fc75371fb971baf6c2d74278)
+        ;
+
+        
+    
+    
+            var circle_marker_c9f3a31c8bb55af38cd207f8f380dbf8 = L.circleMarker(
+                [-23.5039, 179.0002],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_576e62dd7c5e4eb267148d124f55e01b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_87cb583ab3cd188d9114155a8c5f3f2c = $(`<div id="html_87cb583ab3cd188d9114155a8c5f3f2c" style="width: 100.0%; height: 100.0%;">         <b>south of the Fiji Islands</b><br>         Magnitude: 5<br>         Depth: 576.381 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_576e62dd7c5e4eb267148d124f55e01b.setContent(html_87cb583ab3cd188d9114155a8c5f3f2c);
+            
+        
+
+        circle_marker_c9f3a31c8bb55af38cd207f8f380dbf8.bindPopup(popup_576e62dd7c5e4eb267148d124f55e01b)
+        ;
+
+        
+    
+    
+            var circle_marker_7936e9a95d53da771a8c14d646b34b4f = L.circleMarker(
+                [-31.292, -68.7568],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_4a34ce7813e87e8f116969f81e87cf3e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_bcf10a32bc13629e31eaf948993f2e67 = $(`<div id="html_bcf10a32bc13629e31eaf948993f2e67" style="width: 100.0%; height: 100.0%;">         <b>27 km NW of Albardón, Argentina</b><br>         Magnitude: 4.5<br>         Depth: 101.714 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_4a34ce7813e87e8f116969f81e87cf3e.setContent(html_bcf10a32bc13629e31eaf948993f2e67);
+            
+        
+
+        circle_marker_7936e9a95d53da771a8c14d646b34b4f.bindPopup(popup_4a34ce7813e87e8f116969f81e87cf3e)
+        ;
+
+        
+    
+    
+            var circle_marker_62280e1d50d1721af72b6358f2704771 = L.circleMarker(
+                [-8.8053, 125.1646],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.6, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_1c21c7e3c1963610a752623557688011 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_438c595873d3f356adb2bf8caa2b20fc = $(`<div id="html_438c595873d3f356adb2bf8caa2b20fc" style="width: 100.0%; height: 100.0%;">         <b>21 km NNW of Maliana, Timor Leste</b><br>         Magnitude: 4.8<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_1c21c7e3c1963610a752623557688011.setContent(html_438c595873d3f356adb2bf8caa2b20fc);
+            
+        
+
+        circle_marker_62280e1d50d1721af72b6358f2704771.bindPopup(popup_1c21c7e3c1963610a752623557688011)
+        ;
+
+        
+    
+    
+            var circle_marker_dfcf49dc01bcb5d5ed0dfe80746b04e1 = L.circleMarker(
+                [51.799, 176.738],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.4, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_e15b34a67e2a9c82cddb630fb10abc91 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_07667841dc8369ba131bedd744ff31e6 = $(`<div id="html_07667841dc8369ba131bedd744ff31e6" style="width: 100.0%; height: 100.0%;">         <b>268 km ESE of Attu Station, Alaska</b><br>         Magnitude: 4.2<br>         Depth: 8.4 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtijxu" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_e15b34a67e2a9c82cddb630fb10abc91.setContent(html_07667841dc8369ba131bedd744ff31e6);
+            
+        
+
+        circle_marker_dfcf49dc01bcb5d5ed0dfe80746b04e1.bindPopup(popup_e15b34a67e2a9c82cddb630fb10abc91)
+        ;
+
+        
+    
+    
+            var circle_marker_3793ba881b55fa4b0ea32947b48db48a = L.circleMarker(
+                [38.8381, 56.5794],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.6, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_4c93027ad2c92b3f8e5908a19203fb65 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5261352d7a4611cddc5befcd32b0a713 = $(`<div id="html_5261352d7a4611cddc5befcd32b0a713" style="width: 100.0%; height: 100.0%;">         <b>30 km ESE of Serdar, Turkmenistan</b><br>         Magnitude: 4.3<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqp" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_4c93027ad2c92b3f8e5908a19203fb65.setContent(html_5261352d7a4611cddc5befcd32b0a713);
+            
+        
+
+        circle_marker_3793ba881b55fa4b0ea32947b48db48a.bindPopup(popup_4c93027ad2c92b3f8e5908a19203fb65)
+        ;
+
+        
+    
+    
+            var circle_marker_6c55898511360e668c6db8de5e0c773d = L.circleMarker(
+                [51.718, 177.351],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.2, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_64f6da67840a16fd609fab4f8fed3362 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3a693f39c1776b3120445ae2c5b1451e = $(`<div id="html_3a693f39c1776b3120445ae2c5b1451e" style="width: 100.0%; height: 100.0%;">         <b>Rat Islands, Aleutian Islands, Alaska</b><br>         Magnitude: 4.1<br>         Depth: 6.2 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdkgy" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_64f6da67840a16fd609fab4f8fed3362.setContent(html_3a693f39c1776b3120445ae2c5b1451e);
+            
+        
+
+        circle_marker_6c55898511360e668c6db8de5e0c773d.bindPopup(popup_64f6da67840a16fd609fab4f8fed3362)
+        ;
+
+        
+    
+    
+            var circle_marker_c2b1154c0ebca758166e4784de5400d0 = L.circleMarker(
+                [51.85, 177.26],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_ee60385ce651457733d498cf50abc726 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_305522f6bb9d773e9ee70a08750c1542 = $(`<div id="html_305522f6bb9d773e9ee70a08750c1542" style="width: 100.0%; height: 100.0%;">         <b>298 km ESE of Attu Station, Alaska</b><br>         Magnitude: 4<br>         Depth: 9.3 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdjdi" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_ee60385ce651457733d498cf50abc726.setContent(html_305522f6bb9d773e9ee70a08750c1542);
+            
+        
+
+        circle_marker_c2b1154c0ebca758166e4784de5400d0.bindPopup(popup_ee60385ce651457733d498cf50abc726)
+        ;
+
+        
+    
+    
+            var circle_marker_f6e5ba71a7539ad2c40d67cd86d1d788 = L.circleMarker(
+                [-21.2458, -68.6811],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.4, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_6a8db98a2b255ca3e9b3ee67bdb71866 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_5da64665b55ca33f8c209d4c798098a8 = $(`<div id="html_5da64665b55ca33f8c209d4c798098a8" style="width: 100.0%; height: 100.0%;">         <b>44 km W of Ollagüe, Chile</b><br>         Magnitude: 4.2<br>         Depth: 125.537 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqc" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_6a8db98a2b255ca3e9b3ee67bdb71866.setContent(html_5da64665b55ca33f8c209d4c798098a8);
+            
+        
+
+        circle_marker_f6e5ba71a7539ad2c40d67cd86d1d788.bindPopup(popup_6a8db98a2b255ca3e9b3ee67bdb71866)
+        ;
+
+        
+    
+    
+            var circle_marker_a5b1005ffaadcab17e8bdea9e5e16850 = L.circleMarker(
+                [-31.1051, -179.2695],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.6, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_c60100a18716edbab4dc540144712b92 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f91c8c6b138210ab62217b43109f23d3 = $(`<div id="html_f91c8c6b138210ab62217b43109f23d3" style="width: 100.0%; height: 100.0%;">         <b>Kermadec Islands region</b><br>         Magnitude: 4.3<br>         Depth: 245.745 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqh" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_c60100a18716edbab4dc540144712b92.setContent(html_f91c8c6b138210ab62217b43109f23d3);
+            
+        
+
+        circle_marker_a5b1005ffaadcab17e8bdea9e5e16850.bindPopup(popup_c60100a18716edbab4dc540144712b92)
+        ;
+
+        
+    
+    
+            var circle_marker_07a8be71c5ce089a4c70ccee3608fe78 = L.circleMarker(
+                [-18.9213, -69.0538],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.2, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_a17ac39bab36540adb643984bf729e82 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_87250ec6cb601a8ed60509ad3e2fabec = $(`<div id="html_87250ec6cb601a8ed60509ad3e2fabec" style="width: 100.0%; height: 100.0%;">         <b>58 km NE of Camiña, Chile</b><br>         Magnitude: 4.6<br>         Depth: 128.8 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_a17ac39bab36540adb643984bf729e82.setContent(html_87250ec6cb601a8ed60509ad3e2fabec);
+            
+        
+
+        circle_marker_07a8be71c5ce089a4c70ccee3608fe78.bindPopup(popup_a17ac39bab36540adb643984bf729e82)
+        ;
+
+        
+    
+    
+            var circle_marker_417253d9804abcf8cacd37b1b9b89360 = L.circleMarker(
+                [51.795, 177.189],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_465a330c2a4b2aa2a4aa23d03359d805);
+        
+    
+        var popup_c5b021ec8ba78f3e3d6b7575b051a4a8 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_760bb300b77ed8cfc4420c4bb887752d = $(`<div id="html_760bb300b77ed8cfc4420c4bb887752d" style="width: 100.0%; height: 100.0%;">         <b>296 km ESE of Attu Station, Alaska</b><br>         Magnitude: 4<br>         Depth: 10.2 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xszswh" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_c5b021ec8ba78f3e3d6b7575b051a4a8.setContent(html_760bb300b77ed8cfc4420c4bb887752d);
+            
+        
+
+        circle_marker_417253d9804abcf8cacd37b1b9b89360.bindPopup(popup_c5b021ec8ba78f3e3d6b7575b051a4a8)
+        ;
+
+        
+    
+</script>
+</html>

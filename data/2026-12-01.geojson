@@ -1,0 +1,941 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1796171651000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-01&endtime=2026-12-02&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.8.4",
+    "count": 23
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "272 km ESE of Attu Station, Alaska",
+        "time": 1796167167797,
+        "updated": 1796171523512,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xurzgj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xurzgj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.405,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026xurzgj",
+        "ids": ",aka2026xurzgj,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 21,
+        "dmin": 1.2,
+        "rms": 0.8,
+        "gap": 206,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 272 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.678,
+          51.668,
+          4.6
+        ]
+      },
+      "id": "aka2026xurzgj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "283 km ESE of Attu Station, Alaska",
+        "time": 1796165403887,
+        "updated": 1796171266403,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuqztc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xuqztc&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.75,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026xuqztc",
+        "ids": ",aka2026xuqztc,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 12,
+        "dmin": 1,
+        "rms": 0.5,
+        "gap": 200,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 283 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.908,
+          51.714,
+          3.8
+        ]
+      },
+      "id": "aka2026xuqztc"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "54 km S of Adak, Alaska",
+        "time": 1796150748021,
+        "updated": 1796151713040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uevw",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uevw&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.395,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "6000uevw",
+        "ids": ",aka2026xuivyr,us6000uevw,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 39,
+        "dmin": 0.484,
+        "rms": 0.49,
+        "gap": 197,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - 54 km S of Adak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.5381,
+          51.3852,
+          38.456
+        ]
+      },
+      "id": "us6000uevw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.22,
+        "place": "9 km ENE of Guaymate, Dominican Republic",
+        "time": 1796147923840,
+        "updated": 1796149789192,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026335000",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr2026335000&format=geojson",
+        "felt": 2,
+        "cdi": 2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 274,
+        "net": "pr",
+        "code": "2026335000",
+        "ids": ",us6000uevr,pr2026335000,",
+        "sources": ",us,pr,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 29,
+        "dmin": 0.5225,
+        "rms": 0.39,
+        "gap": 153,
+        "magType": "md",
+        "type": "earthquake",
+        "title": "M 4.2 - 9 km ENE of Guaymate, Dominican Republic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.8956,
+          18.6065,
+          124
+        ]
+      },
+      "id": "pr2026335000"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
+        "time": 1796140781743,
+        "updated": 1796141905512,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu4",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ueu4&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 5.45,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "6000ueu4",
+        "ids": ",aka2026xudhwo,us6000ueu4,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 69,
+        "dmin": 0.664,
+        "rms": 0.62,
+        "gap": 138,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - Rat Islands, Aleutian Islands, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.437,
+          51.9876,
+          9.219
+        ]
+      },
+      "id": "us6000ueu4"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "13 km ESE of Bagad\u00f3, Colombia",
+        "time": 1796138836225,
+        "updated": 1796148555868,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueu0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ueu0&format=geojson",
+        "felt": 1,
+        "cdi": 2.2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "6000ueu0",
+        "ids": ",us6000ueu0,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 35,
+        "dmin": 1.144,
+        "rms": 0.57,
+        "gap": 58,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 13 km ESE of Bagad\u00f3, Colombia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -76.3128,
+          5.3481,
+          111.631
+        ]
+      },
+      "id": "us6000ueu0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "73 km S of Shikotan, Russia",
+        "time": 1796129568585,
+        "updated": 1796143399040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetq",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uetq&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "6000uetq",
+        "ids": ",us6000uetq,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 83,
+        "dmin": 2.928,
+        "rms": 0.55,
+        "gap": 125,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 73 km S of Shikotan, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.819,
+          43.1443,
+          46.902
+        ]
+      },
+      "id": "us6000uetq"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "285 km ESE of Attu Station, Alaska",
+        "time": 1796128809744,
+        "updated": 1796142825901,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtwqxk",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtwqxk&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.018,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "ak",
+        "code": "a2026xtwqxk",
+        "ids": ",aka2026xtwqxk,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 9,
+        "dmin": 1,
+        "rms": 0.6,
+        "gap": 203,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.3 - 285 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.903,
+          51.664,
+          14.2
+        ]
+      },
+      "id": "aka2026xtwqxk"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "179 km WSW of Gorontalo, Indonesia",
+        "time": 1796127097376,
+        "updated": 1796128902040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uetj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "6000uetj",
+        "ids": ",us6000uetj,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 45,
+        "dmin": 5.462,
+        "rms": 0.69,
+        "gap": 112,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 179 km WSW of Gorontalo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          121.4886,
+          0.1998,
+          186.324
+        ]
+      },
+      "id": "us6000uetj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "275 km ESE of Attu Station, Alaska",
+        "time": 1796125730005,
+        "updated": 1796142942036,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtuyld",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtuyld&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.771,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "ak",
+        "code": "a2026xtuyld",
+        "ids": ",aka2026xtuyld,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 11,
+        "dmin": 1.1,
+        "rms": 0.8,
+        "gap": 205,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.3 - 275 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.743,
+          51.668,
+          6.9
+        ]
+      },
+      "id": "aka2026xtuyld"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "31 km NE of Codrington, Antigua and Barbuda",
+        "time": 1796121131111,
+        "updated": 1796140058040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uetn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uetn&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "6000uetn",
+        "ids": ",us6000uetn,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 35,
+        "dmin": 0.235,
+        "rms": 0.85,
+        "gap": 154,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 31 km NE of Codrington, Antigua and Barbuda"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.5965,
+          17.819,
+          28.524
+        ]
+      },
+      "id": "us6000uetn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "45 km ESE of \u012al\u0101m, Iran",
+        "time": 1796118987454,
+        "updated": 1796126577676,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesx",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uesx&format=geojson",
+        "felt": 1,
+        "cdi": 4.7,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 370,
+        "net": "us",
+        "code": "6000uesx",
+        "ids": ",us6000uesx,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 106,
+        "dmin": 5.733,
+        "rms": 0.45,
+        "gap": 53,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 45 km ESE of \u012al\u0101m, Iran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          46.867,
+          33.472,
+          10
+        ]
+      },
+      "id": "us6000uesx"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "south of the Fiji Islands",
+        "time": 1796117207046,
+        "updated": 1796118325040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uesn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uesn&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "6000uesn",
+        "ids": ",us6000uesn,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 5.798,
+        "rms": 0.82,
+        "gap": 132,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - south of the Fiji Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.0002,
+          -23.5039,
+          576.381
+        ]
+      },
+      "id": "us6000uesn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "27 km NW of Albard\u00f3n, Argentina",
+        "time": 1796112233420,
+        "updated": 1796114657040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues7",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ues7&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "6000ues7",
+        "ids": ",us6000ues7,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 0.264,
+        "rms": 0.96,
+        "gap": 45,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 27 km NW of Albard\u00f3n, Argentina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.7568,
+          -31.292,
+          101.714
+        ]
+      },
+      "id": "us6000ues7"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "21 km NNW of Maliana, Timor Leste",
+        "time": 1796109646193,
+        "updated": 1796131026611,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ues2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ues2&format=geojson",
+        "felt": 1,
+        "cdi": 2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 355,
+        "net": "us",
+        "code": "6000ues2",
+        "ids": ",us6000ues2,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 28,
+        "dmin": 6.563,
+        "rms": 0.5,
+        "gap": 102,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 21 km NNW of Maliana, Timor Leste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.1646,
+          -8.8053,
+          10
+        ]
+      },
+      "id": "us6000ues2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "268 km ESE of Attu Station, Alaska",
+        "time": 1796103138425,
+        "updated": 1796105783828,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtijxu",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtijxu&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.807,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "ak",
+        "code": "a2026xtijxu",
+        "ids": ",aka2026xtijxu,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 17,
+        "dmin": 1.1,
+        "rms": 0.6,
+        "gap": 197,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.2 - 268 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.738,
+          51.799,
+          8.4
+        ]
+      },
+      "id": "aka2026xtijxu"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "30 km ESE of Serdar, Turkmenistan",
+        "time": 1796096055543,
+        "updated": 1796097119040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqp",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ueqp&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000ueqp",
+        "ids": ",us6000ueqp,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 12,
+        "dmin": 7.997,
+        "rms": 0.57,
+        "gap": 193,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 30 km ESE of Serdar, Turkmenistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.5794,
+          38.8381,
+          10
+        ]
+      },
+      "id": "us6000ueqp"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
+        "time": 1796094164812,
+        "updated": 1796106312277,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdkgy",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtdkgy&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.412,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "ak",
+        "code": "a2026xtdkgy",
+        "ids": ",aka2026xtdkgy,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 13,
+        "dmin": 0.8,
+        "rms": 0.8,
+        "gap": 193,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.1 - Rat Islands, Aleutian Islands, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.351,
+          51.718,
+          6.2
+        ]
+      },
+      "id": "aka2026xtdkgy"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "298 km ESE of Attu Station, Alaska",
+        "time": 1796094086413,
+        "updated": 1796106441318,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdjdi",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtdjdi&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 4.029,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026xtdjdi",
+        "ids": ",aka2026xtdjdi,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 14,
+        "dmin": 0.8,
+        "rms": 0.4,
+        "gap": 186,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 298 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.26,
+          51.85,
+          9.3
+        ]
+      },
+      "id": "aka2026xtdjdi"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "44 km W of Ollag\u00fce, Chile",
+        "time": 1796092922219,
+        "updated": 1796095864040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ueqc&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "6000ueqc",
+        "ids": ",us6000ueqc,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 20,
+        "dmin": 0.757,
+        "rms": 0.82,
+        "gap": 87,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 44 km W of Ollag\u00fce, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.6811,
+          -21.2458,
+          125.537
+        ]
+      },
+      "id": "us6000ueqc"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "Kermadec Islands region",
+        "time": 1796092738456,
+        "updated": 1796095545040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ueqh&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000ueqh",
+        "ids": ",us6000ueqh,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 18,
+        "dmin": 2.187,
+        "rms": 1.31,
+        "gap": 111,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - Kermadec Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -179.2695,
+          -31.1051,
+          245.745
+        ]
+      },
+      "id": "us6000ueqh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "58 km NE of Cami\u00f1a, Chile",
+        "time": 1796088718936,
+        "updated": 1796089527040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uepy",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uepy&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "6000uepy",
+        "ids": ",us6000uepy,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 0.725,
+        "rms": 0.9,
+        "gap": 77,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 58 km NE of Cami\u00f1a, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.0538,
+          -18.9213,
+          128.8
+        ]
+      },
+      "id": "us6000uepy"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "296 km ESE of Attu Station, Alaska",
+        "time": 1796087560785,
+        "updated": 1796105522338,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xszswh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xszswh&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.604,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026xszswh",
+        "ids": ",aka2026xszswh,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 19,
+        "dmin": 0.8,
+        "rms": 0.5,
+        "gap": 191,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 296 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.189,
+          51.795,
+          10.2
+        ]
+      },
+      "id": "aka2026xszswh"
+    }
+  ],
+  "bbox": [
+    -179.2695,
+    -31.292,
+    3.8,
+    179.0002,
+    51.9876,
+    576.381
+  ]
+}
