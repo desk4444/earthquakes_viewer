@@ -1,0 +1,981 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1796750337000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-07&endtime=2026-12-08&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.8.4",
+    "count": 24
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "59 km SSW of Challapata, Bolivia",
+        "time": 1796686320441,
+        "updated": 1796705796040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugw8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugw8&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "6000ugw8",
+        "ids": ",us6000ugw8,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 35,
+        "dmin": 2.123,
+        "rms": 0.83,
+        "gap": 82,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 59 km SSW of Challapata, Bolivia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.051,
+          -19.3709,
+          230.467
+        ]
+      },
+      "id": "us6000ugw8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "293 km ESE of Attu Station, Alaska",
+        "time": 1796686285972,
+        "updated": 1796705184040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugx2&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.429,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000ugx2",
+        "ids": ",aka2026yfuncw,us6000ugx2,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 54,
+        "dmin": 0.887,
+        "rms": 0.98,
+        "gap": 189,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 293 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.15,
+          51.824,
+          10
+        ]
+      },
+      "id": "us6000ugx2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "290 km ESE of Attu Station, Alaska",
+        "time": 1796668735962,
+        "updated": 1796692435905,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfktnc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yfktnc&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.652,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026yfktnc",
+        "ids": ",aka2026yfktnc,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 27,
+        "dmin": 1,
+        "rms": 0.5,
+        "gap": 203,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 290 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.978,
+          51.655,
+          0.6
+        ]
+      },
+      "id": "aka2026yfktnc"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "122 km NNE of Caluula, Somalia",
+        "time": 1796657000251,
+        "updated": 1796659254040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpu",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugpu&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "6000ugpu",
+        "ids": ",us6000ugpu,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 6.657,
+        "rms": 0.8,
+        "gap": 109,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 122 km NNE of Caluula, Somalia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0584,
+          13.0304,
+          10
+        ]
+      },
+      "id": "us6000ugpu"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "70 km S of Ust\u2019-Kamchatsk Staryy, Russia",
+        "time": 1796655960499,
+        "updated": 1796658864040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugpr",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugpr&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000ugpr",
+        "ids": ",us6000ugpr,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 26,
+        "dmin": 3.832,
+        "rms": 0.92,
+        "gap": 136,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 70 km S of Ust\u2019-Kamchatsk Staryy, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          162.6616,
+          55.6048,
+          35
+        ]
+      },
+      "id": "us6000ugpr"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "114 km N of Bereeda, Somalia",
+        "time": 1796654074071,
+        "updated": 1796658671040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugi5",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugi5&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "6000ugi5",
+        "ids": ",us6000ugi5,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 6.876,
+        "rms": 0.78,
+        "gap": 104,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 114 km N of Bereeda, Somalia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.2537,
+          12.8917,
+          10
+        ]
+      },
+      "id": "us6000ugi5"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "21 km WNW of Khowy, Iran",
+        "time": 1796653476679,
+        "updated": 1796657822040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugds",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugds&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "6000ugds",
+        "ids": ",us6000ugds,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 33,
+        "dmin": 1.324,
+        "rms": 0.72,
+        "gap": 101,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 21 km WNW of Khowy, Iran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.7077,
+          38.5892,
+          10
+        ]
+      },
+      "id": "us6000ugds"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "130 km NNE of Caluula, Somalia",
+        "time": 1796653016916,
+        "updated": 1796655250040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugd1",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugd1&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "6000ugd1",
+        "ids": ",us6000ugd1,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 35,
+        "dmin": 6.68,
+        "rms": 0.33,
+        "gap": 110,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 130 km NNE of Caluula, Somalia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.0993,
+          13.0959,
+          10
+        ]
+      },
+      "id": "us6000ugd1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "133 km ENE of Diego de Almagro, Chile",
+        "time": 1796649134683,
+        "updated": 1796650006040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9m",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug9m&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "6000ug9m",
+        "ids": ",us6000ug9m,",
+        "sources": ",us,",
+        "types": ",moment-tensor,origin,phase-data,",
+        "nst": 34,
+        "dmin": 0.96,
+        "rms": 1.3,
+        "gap": 96,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.0 - 133 km ENE of Diego de Almagro, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.8516,
+          -25.8565,
+          106.647
+        ]
+      },
+      "id": "us6000ug9m"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "2 km ESE of Tarragona, Philippines",
+        "time": 1796646151600,
+        "updated": 1796647102040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9i",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug9i&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "6000ug9i",
+        "ids": ",us6000ug9i,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 0.883,
+        "rms": 0.61,
+        "gap": 139,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 2 km ESE of Tarragona, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.4695,
+          7.0431,
+          146.96
+        ]
+      },
+      "id": "us6000ug9i"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "100 km ESE of Madang, Papua New Guinea",
+        "time": 1796645649363,
+        "updated": 1796646617040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9g",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug9g&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "6000ug9g",
+        "ids": ",us6000ug9g,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 3.793,
+        "rms": 0.84,
+        "gap": 68,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 100 km ESE of Madang, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.5922,
+          -5.6296,
+          104.28
+        ]
+      },
+      "id": "us6000ug9g"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "180 km NW of Port-Olry, Vanuatu",
+        "time": 1796641733405,
+        "updated": 1796643030040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug9d",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug9d&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "6000ug9d",
+        "ids": ",us6000ug9d,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 28,
+        "dmin": 6.69,
+        "rms": 0.93,
+        "gap": 119,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 180 km NW of Port-Olry, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.8025,
+          -13.9821,
+          10
+        ]
+      },
+      "id": "us6000ug9d"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "52 km NE of Calama, Chile",
+        "time": 1796641264675,
+        "updated": 1796642170040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug99",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug99&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "6000ug99",
+        "ids": ",us6000ug99,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 36,
+        "dmin": 0.737,
+        "rms": 0.87,
+        "gap": 88,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 52 km NE of Calama, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.5418,
+          -22.1442,
+          114.87
+        ]
+      },
+      "id": "us6000ug99"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "23 km SSE of Atlasovo, Russia",
+        "time": 1796636936307,
+        "updated": 1796638411040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8x",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug8x&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "6000ug8x",
+        "ids": ",us6000ug8x,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 2.64,
+        "rms": 0.85,
+        "gap": 138,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 23 km SSE of Atlasovo, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.8323,
+          55.4282,
+          201.048
+        ]
+      },
+      "id": "us6000ug8x"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "south of the Fiji Islands",
+        "time": 1796636465833,
+        "updated": 1796637986040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8w",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug8w&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000ug8w",
+        "ids": ",us6000ug8w,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 20,
+        "dmin": 6.346,
+        "rms": 0.87,
+        "gap": 136,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - south of the Fiji Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -179.8776,
+          -23.8185,
+          527.328
+        ]
+      },
+      "id": "us6000ug8w"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "271 km ESE of Attu Station, Alaska",
+        "time": 1796630241802,
+        "updated": 1796716394040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugq2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugq2&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 1.789,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "6000ugq2",
+        "ids": ",aka2026yepili,us6000ugq2,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 59,
+        "dmin": 1.258,
+        "rms": 0.69,
+        "gap": 159,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - 271 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.6126,
+          51.6114,
+          10
+        ]
+      },
+      "id": "us6000ugq2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "264 km ESE of Attu Station, Alaska",
+        "time": 1796627489846,
+        "updated": 1796718872040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugq1",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugq1&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.454,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "6000ugq1",
+        "ids": ",aka2026yenvon,us6000ugq1,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 70,
+        "dmin": 1.27,
+        "rms": 0.59,
+        "gap": 194,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 264 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.5658,
+          51.6804,
+          10
+        ]
+      },
+      "id": "us6000ugq1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "71 km S of Gorontalo, Indonesia",
+        "time": 1796627425624,
+        "updated": 1796634850040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug8f",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug8f&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "6000ug8f",
+        "ids": ",us6000ug8f,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 51,
+        "dmin": 5.917,
+        "rms": 0.84,
+        "gap": 120,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 71 km S of Gorontalo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.1042,
+          -0.1038,
+          127.828
+        ]
+      },
+      "id": "us6000ug8f"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "278 km ESE of Attu Station, Alaska",
+        "time": 1796624519160,
+        "updated": 1796717281040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugq0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugq0&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.837,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "6000ugq0",
+        "ids": ",aka2026yemenw,us6000ugq0,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 79,
+        "dmin": 1.069,
+        "rms": 0.49,
+        "gap": 197,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 278 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.8667,
+          51.7677,
+          10
+        ]
+      },
+      "id": "us6000ugq0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "15 km SSE of Nakashibetsu, Japan",
+        "time": 1796623030027,
+        "updated": 1796632797040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug86",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug86&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "6000ug86",
+        "ids": ",us6000ug86,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 103,
+        "dmin": 1.919,
+        "rms": 0.56,
+        "gap": 163,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 15 km SSE of Nakashibetsu, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          145.057,
+          43.4193,
+          112.962
+        ]
+      },
+      "id": "us6000ug86"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "108 km SSE of Lata, Solomon Islands",
+        "time": 1796616574363,
+        "updated": 1796617837040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7p",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug7p&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "6000ug7p",
+        "ids": ",us6000ug7p,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 36,
+        "dmin": 9.062,
+        "rms": 1.03,
+        "gap": 121,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 108 km SSE of Lata, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.1964,
+          -11.6247,
+          35
+        ]
+      },
+      "id": "us6000ug7p"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "249 km E of Levuka, Fiji",
+        "time": 1796612427556,
+        "updated": 1796613332040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7h",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug7h&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "6000ug7h",
+        "ids": ",us6000ug7h,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 82,
+        "dmin": 2.685,
+        "rms": 0.71,
+        "gap": 65,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 249 km E of Levuka, Fiji"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.3234,
+          -18.0182,
+          571.167
+        ]
+      },
+      "id": "us6000ug7h"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "110 km NW of San Antonio de los Cobres, Argentina",
+        "time": 1796606952914,
+        "updated": 1796610117040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug7a",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug7a&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "6000ug7a",
+        "ids": ",us6000ug7a,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 21,
+        "dmin": 2.476,
+        "rms": 0.55,
+        "gap": 70,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - 110 km NW of San Antonio de los Cobres, Argentina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.0056,
+          -23.4468,
+          259.141
+        ]
+      },
+      "id": "us6000ug7a"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "6 km WNW of Santa Ana Huista, Guatemala",
+        "time": 1796605725021,
+        "updated": 1796606655040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ug75",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ug75&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "6000ug75",
+        "ids": ",us6000ug75,",
+        "sources": ",us,",
+        "types": ",moment-tensor,origin,phase-data,",
+        "nst": 82,
+        "dmin": 0.631,
+        "rms": 1.15,
+        "gap": 122,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.0 - 6 km WNW of Santa Ana Huista, Guatemala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.8821,
+          15.697,
+          222.646
+        ]
+      },
+      "id": "us6000ug75"
+    }
+  ],
+  "bbox": [
+    -179.8776,
+    -25.8565,
+    0.6,
+    177.15,
+    55.6048,
+    571.167
+  ]
+}
