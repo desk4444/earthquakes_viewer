@@ -1,0 +1,941 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1797109751000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-11&endtime=2026-12-12&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 23
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "289 km ESE of Attu Station, Alaska",
+        "time": 1797018277487,
+        "updated": 1797027602040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pp",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5pp&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.438,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "7000u5pp",
+        "ids": ",aka2026ymxavi,us7000u5pp,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 45,
+        "dmin": 1.056,
+        "rms": 0.74,
+        "gap": 129,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - 289 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.9357,
+          51.642,
+          52.376
+        ]
+      },
+      "id": "us7000u5pp"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "74 km NNE of Maketu, New Zealand",
+        "time": 1797016497393,
+        "updated": 1797018433040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5pa",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5pa&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u5pa",
+        "ids": ",us7000u5pa,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 41,
+        "dmin": 1.18,
+        "rms": 1.15,
+        "gap": 78,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 74 km NNE of Maketu, New Zealand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.7889,
+          -37.1473,
+          229.032
+        ]
+      },
+      "id": "us7000u5pa"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "145 km S of Isangel, Vanuatu",
+        "time": 1797015734164,
+        "updated": 1797017895040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5p8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5p8&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u5p8",
+        "ids": ",us7000u5p8,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 34,
+        "dmin": 2.41,
+        "rms": 1.18,
+        "gap": 98,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 145 km S of Isangel, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          169.231,
+          -20.8535,
+          35
+        ]
+      },
+      "id": "us7000u5p8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "120 km SSE of Sarangani, Philippines",
+        "time": 1797006295582,
+        "updated": 1797007267040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5m4",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5m4&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u5m4",
+        "ids": ",us7000u5m4,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 92,
+        "dmin": 2.69,
+        "rms": 1.11,
+        "gap": 55,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 120 km SSE of Sarangani, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.8271,
+          4.3731,
+          88.826
+        ]
+      },
+      "id": "us7000u5m4"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
+        "time": 1797004962973,
+        "updated": 1797019276239,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ympqjz",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ympqjz&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.818,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026ympqjz",
+        "ids": ",aka2026ympqjz,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 11,
+        "dmin": 0.9,
+        "rms": 0.7,
+        "gap": 328,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - Rat Islands, Aleutian Islands, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.198,
+          51.588,
+          13.3
+        ]
+      },
+      "id": "aka2026ympqjz"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "104 km E of Tomioka, Japan",
+        "time": 1797004409259,
+        "updated": 1797007327040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ly",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ly&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u5ly",
+        "ids": ",us7000u5ly,",
+        "sources": ",us,",
+        "types": ",moment-tensor,origin,phase-data,",
+        "nst": 80,
+        "dmin": 3.262,
+        "rms": 0.59,
+        "gap": 89,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.0 - 104 km E of Tomioka, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.1856,
+          37.2411,
+          29.626
+        ]
+      },
+      "id": "us7000u5ly"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "238 km W of Adak, Alaska",
+        "time": 1796995200264,
+        "updated": 1797082204383,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5lg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5lg&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 6.337,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 1,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u5lg",
+        "ids": ",us7000u5lg,attpvudc,aka2026ymkfdh,",
+        "sources": ",us,at,ak,",
+        "types": ",event-sequence,impact-link,oaf,origin,phase-data,shakemap,",
+        "nst": 66,
+        "dmin": 0.428,
+        "rms": 0.91,
+        "gap": 64,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 238 km W of Adak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.9356,
+          51.6345,
+          10
+        ]
+      },
+      "id": "us7000u5lg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "77 km ENE of Mutsu, Japan",
+        "time": 1796993902665,
+        "updated": 1797032268497,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ld",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ld&format=geojson",
+        "felt": 1,
+        "cdi": 3.4,
+        "mmi": 3.868,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u5ld",
+        "ids": ",us7000u5ld,aka2026ymjoxf,",
+        "sources": ",us,ak,",
+        "types": ",dyfi,origin,phase-data,shakemap,",
+        "nst": 91,
+        "dmin": 0.936,
+        "rms": 0.83,
+        "gap": 104,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 77 km ENE of Mutsu, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          141.998,
+          41.6642,
+          88.951
+        ]
+      },
+      "id": "us7000u5ld"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "56 km SW of Ashk\u0101sham, Afghanistan",
+        "time": 1796991751722,
+        "updated": 1796999472040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5l9",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5l9&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u5l9",
+        "ids": ",us7000u5l9,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 34,
+        "dmin": 2.291,
+        "rms": 1.17,
+        "gap": 185,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 56 km SW of Ashk\u0101sham, Afghanistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.1404,
+          36.2849,
+          91.569
+        ]
+      },
+      "id": "us7000u5l9"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "288 km WNW of Houma, Tonga",
+        "time": 1796979864249,
+        "updated": 1796989916040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5kn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5kn&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u5kn",
+        "ids": ",us7000u5kn,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 41,
+        "dmin": 4.593,
+        "rms": 0.61,
+        "gap": 123,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 288 km WNW of Houma, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.9251,
+          -20.3282,
+          539.612
+        ]
+      },
+      "id": "us7000u5kn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "53 km E of Onagawa Ch\u014d, Japan",
+        "time": 1796974824492,
+        "updated": 1796979779040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k4",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5k4&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u5k4",
+        "ids": ",us7000u5k4,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 48,
+        "dmin": 2.425,
+        "rms": 0.59,
+        "gap": 142,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 53 km E of Onagawa Ch\u014d, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.0541,
+          38.4865,
+          55.523
+        ]
+      },
+      "id": "us7000u5k4"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "6 km NE of Poblado 10, Mexico",
+        "time": 1796973190971,
+        "updated": 1796981934040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5k1",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5k1&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u5k1",
+        "ids": ",us7000u5k1,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 32,
+        "dmin": 2.402,
+        "rms": 1.18,
+        "gap": 159,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 6 km NE of Poblado 10, Mexico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.4045,
+          17.3145,
+          155.96
+        ]
+      },
+      "id": "us7000u5k1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "82 km W of San Antonio de los Cobres, Argentina",
+        "time": 1796972535396,
+        "updated": 1796981487040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5jx",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5jx&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u5jx",
+        "ids": ",us7000u5jx,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 19,
+        "dmin": 2.428,
+        "rms": 0.7,
+        "gap": 89,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 82 km W of San Antonio de los Cobres, Argentina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.1302,
+          -24.2152,
+          178.197
+        ]
+      },
+      "id": "us7000u5jx"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "16 km ESE of Shi Yomi, India",
+        "time": 1796968014753,
+        "updated": 1796972673040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5je&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u5je",
+        "ids": ",us7000u5je,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 3.222,
+        "rms": 0.81,
+        "gap": 114,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 16 km ESE of Shi Yomi, India"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.5294,
+          28.4659,
+          10
+        ]
+      },
+      "id": "us7000u5je"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "292 km ESE of Attu Station, Alaska",
+        "time": 1796967726747,
+        "updated": 1796981070040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5jy",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5jy&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.23,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u5jy",
+        "ids": ",aka2026yluyhr,us7000u5jy,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 26,
+        "dmin": 0.943,
+        "rms": 0.52,
+        "gap": 283,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 292 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.0821,
+          51.7386,
+          10
+        ]
+      },
+      "id": "us7000u5jy"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.2,
+        "place": "8 km NNW of Minto, Alaska",
+        "time": 1796965244616,
+        "updated": 1797109418213,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yltogv&format=geojson",
+        "felt": 1305,
+        "cdi": 5.4,
+        "mmi": 5.46,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 956,
+        "net": "ak",
+        "code": "a2026yltogv",
+        "ids": ",aka2026yltogv,us7000u5j2,",
+        "sources": ",ak,us,",
+        "types": ",dyfi,event-sequence,ground-failure,losspager,moment-tensor,oaf,origin,phase-data,shakemap,",
+        "nst": 195,
+        "dmin": 0.1,
+        "rms": 1.9,
+        "gap": 30,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 5.2 - 8 km NNW of Minto, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -149.4,
+          65.228,
+          5
+        ]
+      },
+      "id": "aka2026yltogv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
+        "time": 1796958950545,
+        "updated": 1796972276107,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylqbik",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ylqbik&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 4.189,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "ak",
+        "code": "a2026ylqbik",
+        "ids": ",aka2026ylqbik,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 14,
+        "dmin": 0.7,
+        "rms": 1.1,
+        "gap": 331,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.2 - Rat Islands, Aleutian Islands, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          177.422,
+          51.886,
+          5
+        ]
+      },
+      "id": "aka2026ylqbik"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "south of the Fiji Islands",
+        "time": 1796958680345,
+        "updated": 1796959792040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5im",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5im&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u5im",
+        "ids": ",us7000u5im,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 11.029,
+        "rms": 1,
+        "gap": 93,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - south of the Fiji Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.3795,
+          -23.8559,
+          601.711
+        ]
+      },
+      "id": "us7000u5im"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "81 km S of Panguna, Papua New Guinea",
+        "time": 1796955427302,
+        "updated": 1796958022040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ic",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ic&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u5ic",
+        "ids": ",us7000u5ic,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 49,
+        "dmin": 4.251,
+        "rms": 0.75,
+        "gap": 69,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 81 km S of Panguna, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.3498,
+          -7.0379,
+          35
+        ]
+      },
+      "id": "us7000u5ic"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "69 km SSE of Shikotan, Russia",
+        "time": 1796954598148,
+        "updated": 1796959968040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ia",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ia&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u5ia",
+        "ids": ",us7000u5ia,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 33,
+        "dmin": 3.231,
+        "rms": 0.42,
+        "gap": 202,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 69 km SSE of Shikotan, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.1939,
+          43.2758,
+          69.742
+        ]
+      },
+      "id": "us7000u5ia"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "Kuril Islands",
+        "time": 1796953472297,
+        "updated": 1796956988040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5i7",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5i7&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u5i7",
+        "ids": ",us7000u5i7,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 48,
+        "dmin": 7.471,
+        "rms": 0.64,
+        "gap": 138,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - Kuril Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.2088,
+          46.2334,
+          10
+        ]
+      },
+      "id": "us7000u5i7"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "26 km S of Marand, Iran",
+        "time": 1796950146294,
+        "updated": 1797014758117,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ht",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ht&format=geojson",
+        "felt": 1,
+        "cdi": 3.8,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 272,
+        "net": "us",
+        "code": "7000u5ht",
+        "ids": ",us7000u5ht,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 26,
+        "dmin": 2.105,
+        "rms": 0.88,
+        "gap": 160,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 26 km S of Marand, Iran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          45.7538,
+          38.1933,
+          10
+        ]
+      },
+      "id": "us7000u5ht"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "67 km WNW of Arauco, Chile",
+        "time": 1796949223161,
+        "updated": 1796952943040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5hr",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5hr&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u5hr",
+        "ids": ",us7000u5hr,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 33,
+        "dmin": 1.823,
+        "rms": 0.95,
+        "gap": 129,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 67 km WNW of Arauco, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.0294,
+          -37.0366,
+          15.977
+        ]
+      },
+      "id": "us7000u5hr"
+    }
+  ],
+  "bbox": [
+    -177.9251,
+    -37.1473,
+    5,
+    179.9356,
+    65.228,
+    601.711
+  ]
+}
