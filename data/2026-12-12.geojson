@@ -1,0 +1,1101 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1797193774000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-12&endtime=2026-12-13&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 27
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "23 km NNE of Semboku, Japan",
+        "time": 1797113382379,
+        "updated": 1797116405040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ww",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ww&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u5ww",
+        "ids": ",us7000u5ww,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 17,
+        "dmin": 0.902,
+        "rms": 0.71,
+        "gap": 136,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 23 km NNE of Semboku, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.8495,
+          39.9016,
+          10
+        ]
+      },
+      "id": "us7000u5ww"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.3,
+        "place": "south of the Fiji Islands",
+        "time": 1797112323000,
+        "updated": 1797113004040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ws",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ws&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 432,
+        "net": "us",
+        "code": "7000u5ws",
+        "ids": ",us7000u5ws,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 30,
+        "dmin": 4.409,
+        "rms": 0.91,
+        "gap": 94,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.3 - south of the Fiji Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.7949,
+          -25.3125,
+          513.848
+        ]
+      },
+      "id": "us7000u5ws"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "131 km WSW of Nikolski, Alaska",
+        "time": 1797110549748,
+        "updated": 1797123002893,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5wn&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.65,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u5wn",
+        "ids": ",aka2026yowijn,us7000u5wn,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 99,
+        "dmin": 1.205,
+        "rms": 0.78,
+        "gap": 122,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 131 km WSW of Nikolski, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.5318,
+          52.339,
+          48.68
+        ]
+      },
+      "id": "us7000u5wn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "41 km WSW of Panguna, Papua New Guinea",
+        "time": 1797107874448,
+        "updated": 1797108867040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5wj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u5wj",
+        "ids": ",us7000u5wj,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 67,
+        "dmin": 3.689,
+        "rms": 0.67,
+        "gap": 98,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 41 km WSW of Panguna, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.1248,
+          -6.4178,
+          124.717
+        ]
+      },
+      "id": "us7000u5wj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "268 km NW of Abepura, Indonesia",
+        "time": 1797104327454,
+        "updated": 1797109985040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wd",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5wd&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u5wd",
+        "ids": ",us7000u5wd,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 40,
+        "dmin": 11.751,
+        "rms": 0.62,
+        "gap": 112,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 268 km NW of Abepura, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.6842,
+          -1.1657,
+          10
+        ]
+      },
+      "id": "us7000u5wd"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "287 km WNW of Houma, Tonga",
+        "time": 1797102985923,
+        "updated": 1797104296040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5wb&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u5wb",
+        "ids": ",us7000u5wb,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 28,
+        "dmin": 4.595,
+        "rms": 0.6,
+        "gap": 136,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 287 km WNW of Houma, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.9017,
+          -20.2988,
+          527.065
+        ]
+      },
+      "id": "us7000u5wb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "54 km S of Shikotan, Russia",
+        "time": 1797094662053,
+        "updated": 1797106195040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vw",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5vw&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u5vw",
+        "ids": ",us7000u5vw,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 96,
+        "dmin": 2.997,
+        "rms": 0.44,
+        "gap": 88,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 54 km S of Shikotan, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.8204,
+          43.318,
+          51.439
+        ]
+      },
+      "id": "us7000u5vw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "west of Macquarie Island",
+        "time": 1797094068492,
+        "updated": 1797106567040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5wg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5wg&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u5wg",
+        "ids": ",us7000u5wg,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 19,
+        "dmin": 16.151,
+        "rms": 0.64,
+        "gap": 127,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - west of Macquarie Island"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.7497,
+          -59.016,
+          10
+        ]
+      },
+      "id": "us7000u5wg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "46 km WSW of Santa Cruz, Chile",
+        "time": 1797093317264,
+        "updated": 1797104091040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vs",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5vs&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u5vs",
+        "ids": ",us7000u5vs,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 0.876,
+        "rms": 0.68,
+        "gap": 177,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - 46 km WSW of Santa Cruz, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.8452,
+          -34.7793,
+          37.563
+        ]
+      },
+      "id": "us7000u5vs"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "173 km N of Lospalos, Timor Leste",
+        "time": 1797092183748,
+        "updated": 1797102877040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vq",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5vq&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u5vq",
+        "ids": ",us7000u5vq,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 117,
+        "dmin": 7.15,
+        "rms": 0.54,
+        "gap": 33,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 173 km N of Lospalos, Timor Leste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.96,
+          -6.9536,
+          388.992
+        ]
+      },
+      "id": "us7000u5vq"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "196 km NNW of Houma, Tonga",
+        "time": 1797089722180,
+        "updated": 1797090635040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5vj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u5vj",
+        "ids": ",us7000u5vj,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 58,
+        "dmin": 5.225,
+        "rms": 1.06,
+        "gap": 78,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 196 km NNW of Houma, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.2355,
+          -19.6296,
+          272.081
+        ]
+      },
+      "id": "us7000u5vj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "77 km NNW of Bela, Pakistan",
+        "time": 1797089375461,
+        "updated": 1797102068040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5vh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5vh&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u5vh",
+        "ids": ",us7000u5vh,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 20,
+        "dmin": 9.077,
+        "rms": 0.72,
+        "gap": 218,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - 77 km NNW of Bela, Pakistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          66.055,
+          26.89,
+          36.842
+        ]
+      },
+      "id": "us7000u5vh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "132 km ESE of McCarthy, Alaska",
+        "time": 1797085785822,
+        "updated": 1797172501007,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5v8&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 4.435,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u5v8",
+        "ids": ",us7000u5v8,aka2026yoioes,",
+        "sources": ",us,ak,",
+        "types": ",losspager,origin,phase-data,shakemap,",
+        "nst": 110,
+        "dmin": 0.398,
+        "rms": 0.87,
+        "gap": 62,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 132 km ESE of McCarthy, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -140.5278,
+          61.1471,
+          5
+        ]
+      },
+      "id": "us7000u5v8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "Reykjanes Ridge",
+        "time": 1797084155758,
+        "updated": 1797093202040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5v3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5v3&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u5v3",
+        "ids": ",us7000u5v3,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 77,
+        "dmin": 7.492,
+        "rms": 0.64,
+        "gap": 51,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 4.8 - Reykjanes Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -31.2237,
+          58.9085,
+          10
+        ]
+      },
+      "id": "us7000u5v3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "Reykjanes Ridge",
+        "time": 1797083060909,
+        "updated": 1797092042040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5uz",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5uz&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u5uz",
+        "ids": ",us7000u5uz,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 54,
+        "dmin": 7.435,
+        "rms": 0.82,
+        "gap": 86,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 4.8 - Reykjanes Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -30.8914,
+          58.8612,
+          10
+        ]
+      },
+      "id": "us7000u5uz"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "Reykjanes Ridge",
+        "time": 1797080949689,
+        "updated": 1797081892040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ur",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ur&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u5ur",
+        "ids": ",us7000u5ur,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 67,
+        "dmin": 7.369,
+        "rms": 0.69,
+        "gap": 46,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.1 - Reykjanes Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -30.9467,
+          58.9597,
+          10
+        ]
+      },
+      "id": "us7000u5ur"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.4,
+        "place": "199 km NW of Tobelo, Indonesia",
+        "time": 1797074440920,
+        "updated": 1797161137945,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ua",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ua&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 0,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 449,
+        "net": "us",
+        "code": "7000u5ua",
+        "ids": ",us7000u5ua,",
+        "sources": ",us,",
+        "types": ",losspager,origin,phase-data,shakemap,",
+        "nst": 86,
+        "dmin": 4.351,
+        "rms": 0.8,
+        "gap": 69,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.4 - 199 km NW of Tobelo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.5693,
+          2.803,
+          51.345
+        ]
+      },
+      "id": "us7000u5ua"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.2,
+        "place": "129 km ENE of Moc\u00edmboa, Mozambique",
+        "time": 1797074240823,
+        "updated": 1797075248040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u9",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5u9&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 416,
+        "net": "us",
+        "code": "7000u5u9",
+        "ids": ",us7000u5u9,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 4.188,
+        "rms": 0.7,
+        "gap": 88,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.2 - 129 km ENE of Moc\u00edmboa, Mozambique"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          41.4425,
+          -10.8544,
+          10
+        ]
+      },
+      "id": "us7000u5u9"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "90 km W of San Antonio de los Cobres, Argentina",
+        "time": 1797068226262,
+        "updated": 1797075726040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5u3&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u5u3",
+        "ids": ",us7000u5u3,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 1.648,
+        "rms": 0.7,
+        "gap": 132,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 90 km W of San Antonio de los Cobres, Argentina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.1992,
+          -24.3403,
+          172.133
+        ]
+      },
+      "id": "us7000u5u3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "12 km ESE of Bukid, Philippines",
+        "time": 1797067667617,
+        "updated": 1797068565040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5u2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5u2&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u5u2",
+        "ids": ",us7000u5u2,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 74,
+        "dmin": 1.546,
+        "rms": 0.82,
+        "gap": 49,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 12 km ESE of Bukid, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.4989,
+          5.5154,
+          207.319
+        ]
+      },
+      "id": "us7000u5u2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "179 km NW of Tobelo, Indonesia",
+        "time": 1797063456287,
+        "updated": 1797069630040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5tm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5tm&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u5tm",
+        "ids": ",us7000u5tm,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 49,
+        "dmin": 4.479,
+        "rms": 0.65,
+        "gap": 103,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 179 km NW of Tobelo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.7187,
+          2.7082,
+          46.577
+        ]
+      },
+      "id": "us7000u5tm"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "29 km SW of San Luque\u00f1o, Mexico",
+        "time": 1797062360916,
+        "updated": 1797063281040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5th",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5th&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u5th",
+        "ids": ",us7000u5th,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 89,
+        "dmin": 1.899,
+        "rms": 1.02,
+        "gap": 129,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 4.8 - 29 km SW of San Luque\u00f1o, Mexico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -94.057,
+          15.835,
+          81.949
+        ]
+      },
+      "id": "us7000u5th"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "16 km NE of Severo-Vostotchnyi Bank, Azerbaijan",
+        "time": 1797058884758,
+        "updated": 1797066610040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ta",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ta&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u5ta",
+        "ids": ",us7000u5ta,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 62,
+        "dmin": 0.227,
+        "rms": 0.81,
+        "gap": 97,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 16 km NE of Severo-Vostotchnyi Bank, Azerbaijan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          49.3624,
+          39.5336,
+          38.476
+        ]
+      },
+      "id": "us7000u5ta"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "247 km SSW of Cilacap, Indonesia",
+        "time": 1797045935187,
+        "updated": 1797047020040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5sj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u5sj",
+        "ids": ",us7000u5sj,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 28,
+        "dmin": 2.355,
+        "rms": 1.18,
+        "gap": 60,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 247 km SSW of Cilacap, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          107.9608,
+          -9.706,
+          10
+        ]
+      },
+      "id": "us7000u5sj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "96 km WSW of San Antonio de los Cobres, Argentina",
+        "time": 1797040997396,
+        "updated": 1797042692040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s4",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5s4&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u5s4",
+        "ids": ",us7000u5s4,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 1.752,
+        "rms": 0.74,
+        "gap": 76,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 96 km WSW of San Antonio de los Cobres, Argentina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.2237,
+          -24.477,
+          184.734
+        ]
+      },
+      "id": "us7000u5s4"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "178 km NW of Tobelo, Indonesia",
+        "time": 1797038431651,
+        "updated": 1797039503040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5s0&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u5s0",
+        "ids": ",us7000u5s0,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 14.534,
+        "rms": 0.91,
+        "gap": 103,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 178 km NW of Tobelo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.7571,
+          2.7403,
+          35
+        ]
+      },
+      "id": "us7000u5s0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "36 km W of Adak, Alaska",
+        "time": 1797034457736,
+        "updated": 1797087954564,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rr",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5rr&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 4.394,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "7000u5rr",
+        "ids": ",av94545773,us7000u5rr,aka2026ynfzxf,",
+        "sources": ",av,us,ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 58,
+        "dmin": 0.008,
+        "rms": 0.99,
+        "gap": 61,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - 36 km W of Adak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.1658,
+          51.871,
+          5
+        ]
+      },
+      "id": "us7000u5rr"
+    }
+  ],
+  "bbox": [
+    -177.9017,
+    -59.016,
+    5,
+    179.7949,
+    61.1471,
+    527.065
+  ]
+}
