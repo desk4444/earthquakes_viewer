@@ -1,0 +1,861 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1797385210000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-15&endtime=2026-12-16&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 21
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "181 km SW of Nikolski, Alaska",
+        "time": 1797367855151,
+        "updated": 1797373784292,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6eh&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.837,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u6eh",
+        "ids": ",aka2026yujhzo,us7000u6eh,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 132,
+        "dmin": 1.657,
+        "rms": 0.73,
+        "gap": 171,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 181 km SW of Nikolski, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -170.8146,
+          51.8352,
+          10
+        ]
+      },
+      "id": "us7000u6eh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "140 km NW of Tobelo, Indonesia",
+        "time": 1797362588421,
+        "updated": 1797366896040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6e5&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u6e5",
+        "ids": ",us7000u6e5,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 32,
+        "dmin": 4.664,
+        "rms": 1.01,
+        "gap": 75,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 140 km NW of Tobelo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.1355,
+          2.6408,
+          78.919
+        ]
+      },
+      "id": "us7000u6e5"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.3,
+        "place": "24 km NW of Norsup, Vanuatu",
+        "time": 1797361947705,
+        "updated": 1797362980040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6e1&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 432,
+        "net": "us",
+        "code": "7000u6e1",
+        "ids": ",us7000u6e1,",
+        "sources": ",us,",
+        "types": ",moment-tensor,origin,phase-data,",
+        "nst": 93,
+        "dmin": 5.377,
+        "rms": 1.1,
+        "gap": 56,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.3 - 24 km NW of Norsup, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.218,
+          -15.9244,
+          34.061
+        ]
+      },
+      "id": "us7000u6e1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "92 km SE of Gul\u2019cha, Kyrgyzstan",
+        "time": 1797360851818,
+        "updated": 1797365315040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6dw&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u6dw",
+        "ids": ",us7000u6dw,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 65,
+        "dmin": 1.543,
+        "rms": 0.71,
+        "gap": 87,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 92 km SE of Gul\u2019cha, Kyrgyzstan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.1655,
+          39.6885,
+          10
+        ]
+      },
+      "id": "us7000u6dw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "Bonin Islands, Japan region",
+        "time": 1797357126042,
+        "updated": 1797358701040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6dl&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u6dl",
+        "ids": ",us7000u6dl,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 104,
+        "dmin": 8.293,
+        "rms": 0.69,
+        "gap": 34,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 4.8 - Bonin Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.6265,
+          28.5992,
+          10
+        ]
+      },
+      "id": "us7000u6dl"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "48 km SE of Boyuibe, Bolivia",
+        "time": 1797357056766,
+        "updated": 1797359451040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6dj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u6dj",
+        "ids": ",us7000u6dj,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 50,
+        "dmin": 2.4,
+        "rms": 0.47,
+        "gap": 59,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 48 km SE of Boyuibe, Bolivia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -62.9573,
+          -20.7411,
+          556.13
+        ]
+      },
+      "id": "us7000u6dj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "40 km W of Palai\u00f3chora, Greece",
+        "time": 1797348405436,
+        "updated": 1797359963040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6ca&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u6ca",
+        "ids": ",us7000u6ca,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 108,
+        "dmin": 1.345,
+        "rms": 1.06,
+        "gap": 76,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 40 km W of Palai\u00f3chora, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2459,
+          35.2901,
+          48.9
+        ]
+      },
+      "id": "us7000u6ca"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.2,
+        "place": "South Sandwich Islands region",
+        "time": 1797343917501,
+        "updated": 1797356202040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6bw&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 416,
+        "net": "us",
+        "code": "7000u6bw",
+        "ids": ",us7000u6bw,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 122,
+        "dmin": 7.743,
+        "rms": 0.55,
+        "gap": 43,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.2 - South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.3185,
+          -60.2123,
+          113.689
+        ]
+      },
+      "id": "us7000u6bw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "271 km SSW of Pagar Alam, Indonesia",
+        "time": 1797343526654,
+        "updated": 1797355570040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6bu&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u6bu",
+        "ids": ",us7000u6bu,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 34,
+        "dmin": 7.963,
+        "rms": 0.66,
+        "gap": 67,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 271 km SSW of Pagar Alam, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          102.2964,
+          -6.2893,
+          10
+        ]
+      },
+      "id": "us7000u6bu"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "3 km WNW of Nuing, Philippines",
+        "time": 1797340311274,
+        "updated": 1797341390040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6br&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u6br",
+        "ids": ",us7000u6br,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 58,
+        "dmin": 1.422,
+        "rms": 0.85,
+        "gap": 82,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 3 km WNW of Nuing, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.4073,
+          5.6486,
+          53.597
+        ]
+      },
+      "id": "us7000u6br"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "6 km NW of Sarangani, Philippines",
+        "time": 1797339681038,
+        "updated": 1797348285040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6bq&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u6bq",
+        "ids": ",us7000u6bq,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 49,
+        "dmin": 1.62,
+        "rms": 0.99,
+        "gap": 108,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 6 km NW of Sarangani, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.4266,
+          5.446,
+          10.769
+        ]
+      },
+      "id": "us7000u6bq"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "226 km W of Port McNeill, Canada",
+        "time": 1797333681991,
+        "updated": 1797341395984,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6b8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6b8&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 0,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u6b8",
+        "ids": ",us7000u6b8,",
+        "sources": ",us,",
+        "types": ",losspager,origin,phase-data,shakemap,",
+        "nst": 32,
+        "dmin": 1.371,
+        "rms": 0.72,
+        "gap": 134,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - 226 km W of Port McNeill, Canada"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -130.2837,
+          50.6721,
+          10
+        ]
+      },
+      "id": "us7000u6b8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "42 km SSE of Adak, Alaska",
+        "time": 1797328291542,
+        "updated": 1797349358040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ay",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6ay&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.692,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u6ay",
+        "ids": ",us7000u6ay,aka2026ytnily,",
+        "sources": ",us,ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 76,
+        "dmin": 0.396,
+        "rms": 0.6,
+        "gap": 185,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 42 km SSE of Adak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.4916,
+          51.5043,
+          52.078
+        ]
+      },
+      "id": "us7000u6ay"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "48 km E of Ossora, Russia",
+        "time": 1797322091754,
+        "updated": 1797326911040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6ac&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u6ac",
+        "ids": ",us7000u6ac,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 55,
+        "dmin": 6.719,
+        "rms": 0.43,
+        "gap": 126,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 48 km E of Ossora, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          163.9162,
+          59.2538,
+          27.735
+        ]
+      },
+      "id": "us7000u6ac"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "97 km WSW of Abra Pampa, Argentina",
+        "time": 1797317028868,
+        "updated": 1797327696040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6a6&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u6a6",
+        "ids": ",us7000u6a6,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 37,
+        "dmin": 1.448,
+        "rms": 0.95,
+        "gap": 41,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 97 km WSW of Abra Pampa, Argentina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.6082,
+          -22.9821,
+          235.282
+        ]
+      },
+      "id": "us7000u6a6"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.3,
+        "place": "52 km ENE of Ossora, Russia",
+        "time": 1797315717042,
+        "updated": 1797316696040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6a3&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 432,
+        "net": "us",
+        "code": "7000u6a3",
+        "ids": ",usauto7000u6a3,us7000u6a3,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,origin,phase-data,",
+        "nst": 109,
+        "dmin": 6.721,
+        "rms": 0.88,
+        "gap": 40,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.3 - 52 km ENE of Ossora, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          163.9549,
+          59.3804,
+          10
+        ]
+      },
+      "id": "us7000u6a3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "125 km WNW of Ternate, Indonesia",
+        "time": 1797311706871,
+        "updated": 1797338988040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u69t&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u69t",
+        "ids": ",us7000u69t,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 55,
+        "dmin": 9.119,
+        "rms": 0.84,
+        "gap": 78,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 125 km WNW of Ternate, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.378,
+          1.2987,
+          39.524
+        ]
+      },
+      "id": "us7000u69t"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "27 km N of Murghob, Tajikistan",
+        "time": 1797310538345,
+        "updated": 1797311629040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69m",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u69m&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u69m",
+        "ids": ",us7000u69m,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 22,
+        "dmin": 1.962,
+        "rms": 0.8,
+        "gap": 98,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 27 km N of Murghob, Tajikistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.9144,
+          38.4143,
+          142.531
+        ]
+      },
+      "id": "us7000u69m"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "68 km E of Ossora, Russia",
+        "time": 1797303253684,
+        "updated": 1797304051040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u699&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u699",
+        "ids": ",us7000u699,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 38,
+        "dmin": 6.888,
+        "rms": 0.77,
+        "gap": 157,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 68 km E of Ossora, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164.2648,
+          59.3096,
+          10
+        ]
+      },
+      "id": "us7000u699"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "14 km W of Sarangani, Philippines",
+        "time": 1797301540376,
+        "updated": 1797302694040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u694&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u694",
+        "ids": ",us7000u694,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 44,
+        "dmin": 1.671,
+        "rms": 1.03,
+        "gap": 128,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 14 km W of Sarangani, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          125.3333,
+          5.4061,
+          77.804
+        ]
+      },
+      "id": "us7000u694"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "161 km ESE of Taira, Japan",
+        "time": 1797301199892,
+        "updated": 1797301956040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u693&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u693",
+        "ids": ",us7000u693,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 1.427,
+        "rms": 1.21,
+        "gap": 73,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 4.7 - 161 km ESE of Taira, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.6835,
+          26.1751,
+          10
+        ]
+      },
+      "id": "us7000u693"
+    }
+  ],
+  "bbox": [
+    -176.4916,
+    -60.2123,
+    10,
+    167.218,
+    59.3804,
+    556.13
+  ]
+}
