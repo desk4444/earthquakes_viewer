@@ -16,7 +16,7 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_d86ccb287d4e41979f7ceb8cd1b60850 {
+                #map_f7ddfc0a329a2ddb1566108de2ee91be {
                     position: relative;
                     width: 100.0vw;
                     height: 100.0vh;
@@ -258,14 +258,14 @@
 <body>
     
     
-            <div class="folium-map" id="map_d86ccb287d4e41979f7ceb8cd1b60850" ></div>
+            <div class="folium-map" id="map_f7ddfc0a329a2ddb1566108de2ee91be" ></div>
         
 </body>
 <script>
     
     
-            var map_d86ccb287d4e41979f7ceb8cd1b60850 = L.map(
-                "map_d86ccb287d4e41979f7ceb8cd1b60850",
+            var map_f7ddfc0a329a2ddb1566108de2ee91be = L.map(
+                "map_f7ddfc0a329a2ddb1566108de2ee91be",
                 {
                     center: [0.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -282,7 +282,7 @@
 
         
     
-            var tile_layer_d5eea0c278175ffbae1829e246ce793b = L.tileLayer(
+            var tile_layer_f0ba44582a8923c2ac20cdef7eea4e6e = L.tileLayer(
                 "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
@@ -299,487 +299,533 @@
             );
         
     
-            tile_layer_d5eea0c278175ffbae1829e246ce793b.addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            tile_layer_f0ba44582a8923c2ac20cdef7eea4e6e.addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-            var circle_marker_b191694ba32c59ed84534fb5db230c89 = L.circleMarker(
+            var circle_marker_334dd2f53fea700f938399edeb1c40c8 = L.circleMarker(
+                [-10.7089, 166.0309],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 3}
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
+        
+    
+        var popup_ed54052b46cd41590c59ba1a30147517 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_37e25c0bee1e24efa12a6459bf7db459 = $(`<div id="html_37e25c0bee1e24efa12a6459bf7db459" style="width: 100.0%; height: 100.0%;">         <b>25 km E of Lata, Solomon Islands</b><br>         Magnitude: 4.5<br>         Depth: 96.399 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6fb" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_ed54052b46cd41590c59ba1a30147517.setContent(html_37e25c0bee1e24efa12a6459bf7db459);
+            
+        
+
+        circle_marker_334dd2f53fea700f938399edeb1c40c8.bindPopup(popup_ed54052b46cd41590c59ba1a30147517)
+        ;
+
+        
+    
+    
+            var circle_marker_0163be9a4ffaa6348d0ab8ece668b6e5 = L.circleMarker(
                 [51.8352, -170.8146],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.2, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_b29f1b986e992c2e1cb4cd9968c5de1d = L.popup({
+        var popup_9ba97d8abb2f08d7d35874d42efe9e66 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_2a950d492359fef19ed1cbab952ff719 = $(`<div id="html_2a950d492359fef19ed1cbab952ff719" style="width: 100.0%; height: 100.0%;">         <b>181 km SW of Nikolski, Alaska</b><br>         Magnitude: 4.6<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_b29f1b986e992c2e1cb4cd9968c5de1d.setContent(html_2a950d492359fef19ed1cbab952ff719);
+                var html_0ea9a0cc440552683bac81dfb771fa7e = $(`<div id="html_0ea9a0cc440552683bac81dfb771fa7e" style="width: 100.0%; height: 100.0%;">         <b>181 km SW of Nikolski, Alaska</b><br>         Magnitude: 4.6<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6eh" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_9ba97d8abb2f08d7d35874d42efe9e66.setContent(html_0ea9a0cc440552683bac81dfb771fa7e);
             
         
 
-        circle_marker_b191694ba32c59ed84534fb5db230c89.bindPopup(popup_b29f1b986e992c2e1cb4cd9968c5de1d)
+        circle_marker_0163be9a4ffaa6348d0ab8ece668b6e5.bindPopup(popup_9ba97d8abb2f08d7d35874d42efe9e66)
         ;
 
         
     
     
-            var circle_marker_3e0cf61b8615639101752251c0673a7e = L.circleMarker(
+            var circle_marker_0f3673c30247ea0d6841b50aaf9c84d7 = L.circleMarker(
                 [2.6408, 127.1355],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.2, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_92812c97da0741ebe6e627c470734ad8 = L.popup({
+        var popup_643efde4526dd649de96d6281b475960 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_26fe2a68ed2713dbb7c40134e3ed1dea = $(`<div id="html_26fe2a68ed2713dbb7c40134e3ed1dea" style="width: 100.0%; height: 100.0%;">         <b>140 km NW of Tobelo, Indonesia</b><br>         Magnitude: 4.6<br>         Depth: 78.919 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_92812c97da0741ebe6e627c470734ad8.setContent(html_26fe2a68ed2713dbb7c40134e3ed1dea);
+                var html_2742446542a9cfa52ed534c4fb614c74 = $(`<div id="html_2742446542a9cfa52ed534c4fb614c74" style="width: 100.0%; height: 100.0%;">         <b>140 km NW of Tobelo, Indonesia</b><br>         Magnitude: 4.6<br>         Depth: 78.919 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e5" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_643efde4526dd649de96d6281b475960.setContent(html_2742446542a9cfa52ed534c4fb614c74);
             
         
 
-        circle_marker_3e0cf61b8615639101752251c0673a7e.bindPopup(popup_92812c97da0741ebe6e627c470734ad8)
+        circle_marker_0f3673c30247ea0d6841b50aaf9c84d7.bindPopup(popup_643efde4526dd649de96d6281b475960)
         ;
 
         
     
     
-            var circle_marker_82bc8ff01bbaaecbec8968d85fc16071 = L.circleMarker(
+            var circle_marker_c8a214795dbe1d39ba7aec78404012d9 = L.circleMarker(
                 [-15.9244, 167.218],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.6, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_07f711327c4d94b8f6aa176e8f117a93 = L.popup({
+        var popup_c24697fbe10aeb972b578856a397c201 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_00b0749d7bc89f4b8be0d3301451275f = $(`<div id="html_00b0749d7bc89f4b8be0d3301451275f" style="width: 100.0%; height: 100.0%;">         <b>24 km NW of Norsup, Vanuatu</b><br>         Magnitude: 5.3<br>         Depth: 34.061 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_07f711327c4d94b8f6aa176e8f117a93.setContent(html_00b0749d7bc89f4b8be0d3301451275f);
+                var html_f944481edc2db938601cdb1cabdd7f1f = $(`<div id="html_f944481edc2db938601cdb1cabdd7f1f" style="width: 100.0%; height: 100.0%;">         <b>24 km NW of Norsup, Vanuatu</b><br>         Magnitude: 5.3<br>         Depth: 34.061 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6e1" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_c24697fbe10aeb972b578856a397c201.setContent(html_f944481edc2db938601cdb1cabdd7f1f);
             
         
 
-        circle_marker_82bc8ff01bbaaecbec8968d85fc16071.bindPopup(popup_07f711327c4d94b8f6aa176e8f117a93)
+        circle_marker_c8a214795dbe1d39ba7aec78404012d9.bindPopup(popup_c24697fbe10aeb972b578856a397c201)
         ;
 
         
     
     
-            var circle_marker_7f495c9ad1cd79a635c31689bbb5de64 = L.circleMarker(
+            var circle_marker_9d4725adc11f8fcc7f0849ed49a1382f = L.circleMarker(
                 [39.6885, 74.1655],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_64d70538d620b012aae34ab7af8723a2 = L.popup({
+        var popup_e9201dd4173e89349f41aaa9b11cb6f8 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_4043e15c04e3718726c0327eed34f963 = $(`<div id="html_4043e15c04e3718726c0327eed34f963" style="width: 100.0%; height: 100.0%;">         <b>92 km SE of Gul’cha, Kyrgyzstan</b><br>         Magnitude: 4.7<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_64d70538d620b012aae34ab7af8723a2.setContent(html_4043e15c04e3718726c0327eed34f963);
+                var html_ead5e68d7e5ef93811d2a3bd143dc59e = $(`<div id="html_ead5e68d7e5ef93811d2a3bd143dc59e" style="width: 100.0%; height: 100.0%;">         <b>92 km SE of Gul’cha, Kyrgyzstan</b><br>         Magnitude: 4.7<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dw" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_e9201dd4173e89349f41aaa9b11cb6f8.setContent(html_ead5e68d7e5ef93811d2a3bd143dc59e);
             
         
 
-        circle_marker_7f495c9ad1cd79a635c31689bbb5de64.bindPopup(popup_64d70538d620b012aae34ab7af8723a2)
+        circle_marker_9d4725adc11f8fcc7f0849ed49a1382f.bindPopup(popup_e9201dd4173e89349f41aaa9b11cb6f8)
         ;
 
         
     
     
-            var circle_marker_a4967e7ada308e7eb62137fe3efb4457 = L.circleMarker(
+            var circle_marker_bb768548bb01676ea7d28453b6560d64 = L.circleMarker(
                 [28.5992, 142.6265],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.6, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_3958c546bc30b3a48b20e877c7746816 = L.popup({
+        var popup_b26d2f0c9557dd643dd8d1b7cd7ab988 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_e312f327ac4f8c35a70e43975c45b0d3 = $(`<div id="html_e312f327ac4f8c35a70e43975c45b0d3" style="width: 100.0%; height: 100.0%;">         <b>Bonin Islands, Japan region</b><br>         Magnitude: 4.8<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_3958c546bc30b3a48b20e877c7746816.setContent(html_e312f327ac4f8c35a70e43975c45b0d3);
+                var html_17e40809ef8950d9cfaf7ff888ae3884 = $(`<div id="html_17e40809ef8950d9cfaf7ff888ae3884" style="width: 100.0%; height: 100.0%;">         <b>Bonin Islands, Japan region</b><br>         Magnitude: 4.8<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dl" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_b26d2f0c9557dd643dd8d1b7cd7ab988.setContent(html_17e40809ef8950d9cfaf7ff888ae3884);
             
         
 
-        circle_marker_a4967e7ada308e7eb62137fe3efb4457.bindPopup(popup_3958c546bc30b3a48b20e877c7746816)
+        circle_marker_bb768548bb01676ea7d28453b6560d64.bindPopup(popup_b26d2f0c9557dd643dd8d1b7cd7ab988)
         ;
 
         
     
     
-            var circle_marker_6f32002c0e4ef9d44f762418d4dc6cb4 = L.circleMarker(
+            var circle_marker_1407de55e4a118b81cb43f116ab68bf1 = L.circleMarker(
                 [-20.7411, -62.9573],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_3d8b235ca3ac27eee6a9b5d948db2e65 = L.popup({
+        var popup_c565d1582591f9e056614301d045c331 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_ef9193d6507be2254b1ff1ca059c2f9b = $(`<div id="html_ef9193d6507be2254b1ff1ca059c2f9b" style="width: 100.0%; height: 100.0%;">         <b>48 km SE of Boyuibe, Bolivia</b><br>         Magnitude: 4.5<br>         Depth: 556.13 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_3d8b235ca3ac27eee6a9b5d948db2e65.setContent(html_ef9193d6507be2254b1ff1ca059c2f9b);
+                var html_754eb32b79ecd8d3be556ada2518a3b7 = $(`<div id="html_754eb32b79ecd8d3be556ada2518a3b7" style="width: 100.0%; height: 100.0%;">         <b>48 km SE of Boyuibe, Bolivia</b><br>         Magnitude: 4.5<br>         Depth: 556.13 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6dj" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_c565d1582591f9e056614301d045c331.setContent(html_754eb32b79ecd8d3be556ada2518a3b7);
             
         
 
-        circle_marker_6f32002c0e4ef9d44f762418d4dc6cb4.bindPopup(popup_3d8b235ca3ac27eee6a9b5d948db2e65)
+        circle_marker_1407de55e4a118b81cb43f116ab68bf1.bindPopup(popup_c565d1582591f9e056614301d045c331)
         ;
 
         
     
     
-            var circle_marker_93fe48a9e3675c8e617f066f7fed3a7e = L.circleMarker(
+            var circle_marker_946f5eb2b4c19c8f854156e86518773c = L.circleMarker(
                 [35.2901, 23.2459],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.0, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_3451f8f6597d3a312a5603734fe7a00b = L.popup({
+        var popup_6c8516f5f14af4673695fc1fec72223c = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_ae5bc5c093ec388b56d324d985fef9dd = $(`<div id="html_ae5bc5c093ec388b56d324d985fef9dd" style="width: 100.0%; height: 100.0%;">         <b>40 km W of Palaióchora, Greece</b><br>         Magnitude: 4.5<br>         Depth: 48.9 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_3451f8f6597d3a312a5603734fe7a00b.setContent(html_ae5bc5c093ec388b56d324d985fef9dd);
+                var html_ae7bea24016a5807a51fab69d7db371a = $(`<div id="html_ae7bea24016a5807a51fab69d7db371a" style="width: 100.0%; height: 100.0%;">         <b>40 km W of Palaióchora, Greece</b><br>         Magnitude: 4.5<br>         Depth: 48.9 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ca" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_6c8516f5f14af4673695fc1fec72223c.setContent(html_ae7bea24016a5807a51fab69d7db371a);
             
         
 
-        circle_marker_93fe48a9e3675c8e617f066f7fed3a7e.bindPopup(popup_3451f8f6597d3a312a5603734fe7a00b)
+        circle_marker_946f5eb2b4c19c8f854156e86518773c.bindPopup(popup_6c8516f5f14af4673695fc1fec72223c)
         ;
 
         
     
     
-            var circle_marker_ad5d5a15618dca9e3f0e9fb559f822ad = L.circleMarker(
+            var circle_marker_dee2f16b571b55f65176a10d05f4404c = L.circleMarker(
                 [-60.2123, -27.3185],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.4, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_1cc8b42d3827dd9664386e53b88fe7b2 = L.popup({
+        var popup_ecd867a2235ff467f639fc83c782e28a = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_567436b5121843218c84047c0db612bb = $(`<div id="html_567436b5121843218c84047c0db612bb" style="width: 100.0%; height: 100.0%;">         <b>South Sandwich Islands region</b><br>         Magnitude: 5.2<br>         Depth: 113.689 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_1cc8b42d3827dd9664386e53b88fe7b2.setContent(html_567436b5121843218c84047c0db612bb);
+                var html_a3eedab9a17df07cb818b7f595b91753 = $(`<div id="html_a3eedab9a17df07cb818b7f595b91753" style="width: 100.0%; height: 100.0%;">         <b>South Sandwich Islands region</b><br>         Magnitude: 5.2<br>         Depth: 113.689 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bw" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_ecd867a2235ff467f639fc83c782e28a.setContent(html_a3eedab9a17df07cb818b7f595b91753);
             
         
 
-        circle_marker_ad5d5a15618dca9e3f0e9fb559f822ad.bindPopup(popup_1cc8b42d3827dd9664386e53b88fe7b2)
+        circle_marker_dee2f16b571b55f65176a10d05f4404c.bindPopup(popup_ecd867a2235ff467f639fc83c782e28a)
         ;
 
         
     
     
-            var circle_marker_264c1a5f9c21fc751cc4f8ebe011c243 = L.circleMarker(
+            var circle_marker_bf31638b3c1b8c098d54acf77043eda4 = L.circleMarker(
                 [-6.2893, 102.2964],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.8, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_da9997db4c39289bde47a92020d53344 = L.popup({
+        var popup_1085bfb3143f1d8a2ddb3dd37160eb72 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_37ac96511541ad70df1f43026ace47e4 = $(`<div id="html_37ac96511541ad70df1f43026ace47e4" style="width: 100.0%; height: 100.0%;">         <b>271 km SSW of Pagar Alam, Indonesia</b><br>         Magnitude: 4.9<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_da9997db4c39289bde47a92020d53344.setContent(html_37ac96511541ad70df1f43026ace47e4);
+                var html_2b3bf9806cb2e051d3746daaeb159ccf = $(`<div id="html_2b3bf9806cb2e051d3746daaeb159ccf" style="width: 100.0%; height: 100.0%;">         <b>271 km SSW of Pagar Alam, Indonesia</b><br>         Magnitude: 4.9<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bu" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_1085bfb3143f1d8a2ddb3dd37160eb72.setContent(html_2b3bf9806cb2e051d3746daaeb159ccf);
             
         
 
-        circle_marker_264c1a5f9c21fc751cc4f8ebe011c243.bindPopup(popup_da9997db4c39289bde47a92020d53344)
+        circle_marker_bf31638b3c1b8c098d54acf77043eda4.bindPopup(popup_1085bfb3143f1d8a2ddb3dd37160eb72)
         ;
 
         
     
     
-            var circle_marker_0e857654b6c53439420e6e6c4c1e539f = L.circleMarker(
+            var circle_marker_f618ce37ca32939fe3f084bec1e24752 = L.circleMarker(
                 [5.6486, 125.4073],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.8, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_f1e7d4a3bae8b74612508d0b0f7c9c0c = L.popup({
+        var popup_a30748226e0884be9094c8a3ece781d5 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_b737db9abebeb7658f0ebf7f03d983d5 = $(`<div id="html_b737db9abebeb7658f0ebf7f03d983d5" style="width: 100.0%; height: 100.0%;">         <b>3 km WNW of Nuing, Philippines</b><br>         Magnitude: 4.9<br>         Depth: 53.597 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_f1e7d4a3bae8b74612508d0b0f7c9c0c.setContent(html_b737db9abebeb7658f0ebf7f03d983d5);
+                var html_72b7f07fafee5393dca0ae4624c98975 = $(`<div id="html_72b7f07fafee5393dca0ae4624c98975" style="width: 100.0%; height: 100.0%;">         <b>3 km WNW of Nuing, Philippines</b><br>         Magnitude: 4.9<br>         Depth: 53.597 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6br" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_a30748226e0884be9094c8a3ece781d5.setContent(html_72b7f07fafee5393dca0ae4624c98975);
             
         
 
-        circle_marker_0e857654b6c53439420e6e6c4c1e539f.bindPopup(popup_f1e7d4a3bae8b74612508d0b0f7c9c0c)
+        circle_marker_f618ce37ca32939fe3f084bec1e24752.bindPopup(popup_a30748226e0884be9094c8a3ece781d5)
         ;
 
         
     
     
-            var circle_marker_a6d87816bb7385517a84093a4b375c84 = L.circleMarker(
+            var circle_marker_5a5bcb287c62f7fe88f9cfd1d068a129 = L.circleMarker(
                 [5.446, 125.4266],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_28b960af414b86e9e56911604085d77f = L.popup({
+        var popup_fecdcf123350e157ffcd2e40095b4f5b = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_a2a4d37ff15a088a4966227f0300794c = $(`<div id="html_a2a4d37ff15a088a4966227f0300794c" style="width: 100.0%; height: 100.0%;">         <b>6 km NW of Sarangani, Philippines</b><br>         Magnitude: 4.7<br>         Depth: 10.769 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_28b960af414b86e9e56911604085d77f.setContent(html_a2a4d37ff15a088a4966227f0300794c);
+                var html_1e1e35b532e2833ef42a81078c33eaa4 = $(`<div id="html_1e1e35b532e2833ef42a81078c33eaa4" style="width: 100.0%; height: 100.0%;">         <b>6 km NW of Sarangani, Philippines</b><br>         Magnitude: 4.7<br>         Depth: 10.769 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bq" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_fecdcf123350e157ffcd2e40095b4f5b.setContent(html_1e1e35b532e2833ef42a81078c33eaa4);
             
         
 
-        circle_marker_a6d87816bb7385517a84093a4b375c84.bindPopup(popup_28b960af414b86e9e56911604085d77f)
+        circle_marker_5a5bcb287c62f7fe88f9cfd1d068a129.bindPopup(popup_fecdcf123350e157ffcd2e40095b4f5b)
         ;
 
         
     
     
-            var circle_marker_2d6b369074e009403d1ab4964642fabf = L.circleMarker(
+            var circle_marker_fbea42be82419b335d2bc3542c23d35d = L.circleMarker(
+                [53.454, -163.1921],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.2, "stroke": true, "weight": 3}
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
+        
+    
+        var popup_c784c4a63640aefe6e9398c1b1230c7b = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_17e91aa6f48545b1f7e82e19e8339639 = $(`<div id="html_17e91aa6f48545b1f7e82e19e8339639" style="width: 100.0%; height: 100.0%;">         <b>156 km S of False Pass, Alaska</b><br>         Magnitude: 4.1<br>         Depth: 24.128 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bj" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_c784c4a63640aefe6e9398c1b1230c7b.setContent(html_17e91aa6f48545b1f7e82e19e8339639);
+            
+        
+
+        circle_marker_fbea42be82419b335d2bc3542c23d35d.bindPopup(popup_c784c4a63640aefe6e9398c1b1230c7b)
+        ;
+
+        
+    
+    
+            var circle_marker_969b3cfe40761268e6a9e05ae2d291ef = L.circleMarker(
                 [50.6721, -130.2837],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_3f93515823797b0e4f1237dcff8e7201 = L.popup({
+        var popup_a83209cf42f9ece58d912a52c613f0a9 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_2c220d4a84b89086a875861f21ce7f52 = $(`<div id="html_2c220d4a84b89086a875861f21ce7f52" style="width: 100.0%; height: 100.0%;">         <b>226 km W of Port McNeill, Canada</b><br>         Magnitude: 4<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6b8" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_3f93515823797b0e4f1237dcff8e7201.setContent(html_2c220d4a84b89086a875861f21ce7f52);
+                var html_55662614a085e3249b5893eb559dfdd0 = $(`<div id="html_55662614a085e3249b5893eb559dfdd0" style="width: 100.0%; height: 100.0%;">         <b>226 km W of Port McNeill, Canada</b><br>         Magnitude: 4<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6b8" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_a83209cf42f9ece58d912a52c613f0a9.setContent(html_55662614a085e3249b5893eb559dfdd0);
             
         
 
-        circle_marker_2d6b369074e009403d1ab4964642fabf.bindPopup(popup_3f93515823797b0e4f1237dcff8e7201)
+        circle_marker_969b3cfe40761268e6a9e05ae2d291ef.bindPopup(popup_a83209cf42f9ece58d912a52c613f0a9)
         ;
 
         
     
     
-            var circle_marker_3c52bcdc10663bcbbbe59ecf10c4cfe3 = L.circleMarker(
+            var circle_marker_dbf79e33bf7388317a09cebc644336ba = L.circleMarker(
                 [51.5043, -176.4916],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.6, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_61c099e293e2986271fba0f07448aa76 = L.popup({
+        var popup_e62b09bdc043aa297d227a6a48211a99 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_7ff9d755e93f8d8a8375934db1db0c3e = $(`<div id="html_7ff9d755e93f8d8a8375934db1db0c3e" style="width: 100.0%; height: 100.0%;">         <b>42 km SSE of Adak, Alaska</b><br>         Magnitude: 4.3<br>         Depth: 52.078 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ay" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_61c099e293e2986271fba0f07448aa76.setContent(html_7ff9d755e93f8d8a8375934db1db0c3e);
+                var html_3bf06a3728e3f851268cf9501dc6c995 = $(`<div id="html_3bf06a3728e3f851268cf9501dc6c995" style="width: 100.0%; height: 100.0%;">         <b>42 km SSE of Adak, Alaska</b><br>         Magnitude: 4.3<br>         Depth: 52.078 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ay" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_e62b09bdc043aa297d227a6a48211a99.setContent(html_3bf06a3728e3f851268cf9501dc6c995);
             
         
 
-        circle_marker_3c52bcdc10663bcbbbe59ecf10c4cfe3.bindPopup(popup_61c099e293e2986271fba0f07448aa76)
+        circle_marker_dbf79e33bf7388317a09cebc644336ba.bindPopup(popup_e62b09bdc043aa297d227a6a48211a99)
         ;
 
         
     
     
-            var circle_marker_ea7f0ef899fcf4ea14c990244496baf6 = L.circleMarker(
+            var circle_marker_cc56069ab8eda675060dddead938c90a = L.circleMarker(
                 [59.2538, 163.9162],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.6, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_c7816b2c6f50c07313945a45bcfa1b58 = L.popup({
+        var popup_c3cf6ab2c037009ea3b3a86baad512af = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_b0f5a9a61c6cdb9af9a5ae926e58c339 = $(`<div id="html_b0f5a9a61c6cdb9af9a5ae926e58c339" style="width: 100.0%; height: 100.0%;">         <b>48 km E of Ossora, Russia</b><br>         Magnitude: 4.8<br>         Depth: 27.735 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_c7816b2c6f50c07313945a45bcfa1b58.setContent(html_b0f5a9a61c6cdb9af9a5ae926e58c339);
+                var html_cb5a6fc05352dbc914f33a05ee7106c2 = $(`<div id="html_cb5a6fc05352dbc914f33a05ee7106c2" style="width: 100.0%; height: 100.0%;">         <b>48 km E of Ossora, Russia</b><br>         Magnitude: 4.8<br>         Depth: 27.735 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_c3cf6ab2c037009ea3b3a86baad512af.setContent(html_cb5a6fc05352dbc914f33a05ee7106c2);
             
         
 
-        circle_marker_ea7f0ef899fcf4ea14c990244496baf6.bindPopup(popup_c7816b2c6f50c07313945a45bcfa1b58)
+        circle_marker_cc56069ab8eda675060dddead938c90a.bindPopup(popup_c3cf6ab2c037009ea3b3a86baad512af)
         ;
 
         
     
     
-            var circle_marker_7889eb80b3a3b9fecafa4632da0c3fa2 = L.circleMarker(
+            var circle_marker_422a1c7a8ddbaf428d250c62fd1d5af3 = L.circleMarker(
                 [-22.9821, -66.6082],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.2, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_e71387e8a9e76fd941aefa4dd075a3c7 = L.popup({
+        var popup_2498eab0af0c39c8950651afb5bf972b = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_26fba35f04ec593a258e9eff83a09638 = $(`<div id="html_26fba35f04ec593a258e9eff83a09638" style="width: 100.0%; height: 100.0%;">         <b>97 km WSW of Abra Pampa, Argentina</b><br>         Magnitude: 4.6<br>         Depth: 235.282 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_e71387e8a9e76fd941aefa4dd075a3c7.setContent(html_26fba35f04ec593a258e9eff83a09638);
+                var html_4159e91a41e68d612c2a87c9557ca934 = $(`<div id="html_4159e91a41e68d612c2a87c9557ca934" style="width: 100.0%; height: 100.0%;">         <b>97 km WSW of Abra Pampa, Argentina</b><br>         Magnitude: 4.6<br>         Depth: 235.282 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_2498eab0af0c39c8950651afb5bf972b.setContent(html_4159e91a41e68d612c2a87c9557ca934);
             
         
 
-        circle_marker_7889eb80b3a3b9fecafa4632da0c3fa2.bindPopup(popup_e71387e8a9e76fd941aefa4dd075a3c7)
+        circle_marker_422a1c7a8ddbaf428d250c62fd1d5af3.bindPopup(popup_2498eab0af0c39c8950651afb5bf972b)
         ;
 
         
     
     
-            var circle_marker_f5ad6e5119495119b7aa73b8e4415080 = L.circleMarker(
+            var circle_marker_2b889846849bfc4afcc9766596035a7c = L.circleMarker(
                 [59.3804, 163.9549],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 10.6, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_5c25d0dcd826b53baeb9d8a75b2bb467 = L.popup({
+        var popup_ddd57c3b268d9049d0a90f15ffe7438a = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_0a0bec8c681bf96ce305ff842dd6a11c = $(`<div id="html_0a0bec8c681bf96ce305ff842dd6a11c" style="width: 100.0%; height: 100.0%;">         <b>52 km ENE of Ossora, Russia</b><br>         Magnitude: 5.3<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_5c25d0dcd826b53baeb9d8a75b2bb467.setContent(html_0a0bec8c681bf96ce305ff842dd6a11c);
+                var html_da4d3ca5689f22d4c7beae8783ceac81 = $(`<div id="html_da4d3ca5689f22d4c7beae8783ceac81" style="width: 100.0%; height: 100.0%;">         <b>52 km ENE of Ossora, Russia</b><br>         Magnitude: 5.3<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_ddd57c3b268d9049d0a90f15ffe7438a.setContent(html_da4d3ca5689f22d4c7beae8783ceac81);
             
         
 
-        circle_marker_f5ad6e5119495119b7aa73b8e4415080.bindPopup(popup_5c25d0dcd826b53baeb9d8a75b2bb467)
+        circle_marker_2b889846849bfc4afcc9766596035a7c.bindPopup(popup_ddd57c3b268d9049d0a90f15ffe7438a)
         ;
 
         
     
     
-            var circle_marker_d4e53e4d1447784dddc8ab570468c300 = L.circleMarker(
+            var circle_marker_a770b94cd75311ac131e1b0e4eb84eb9 = L.circleMarker(
                 [1.2987, 126.378],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_dc8415288e02a2b922b733943af8e534 = L.popup({
+        var popup_82de6198abe862ff26f19fd503e08fe1 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_8f55bb78f6f894417be6a954ce00d83d = $(`<div id="html_8f55bb78f6f894417be6a954ce00d83d" style="width: 100.0%; height: 100.0%;">         <b>125 km WNW of Ternate, Indonesia</b><br>         Magnitude: 4.7<br>         Depth: 39.524 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_dc8415288e02a2b922b733943af8e534.setContent(html_8f55bb78f6f894417be6a954ce00d83d);
+                var html_7d03404c6ada2ffa0b3f8a8fb213d64e = $(`<div id="html_7d03404c6ada2ffa0b3f8a8fb213d64e" style="width: 100.0%; height: 100.0%;">         <b>125 km WNW of Ternate, Indonesia</b><br>         Magnitude: 4.7<br>         Depth: 39.524 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69t" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_82de6198abe862ff26f19fd503e08fe1.setContent(html_7d03404c6ada2ffa0b3f8a8fb213d64e);
             
         
 
-        circle_marker_d4e53e4d1447784dddc8ab570468c300.bindPopup(popup_dc8415288e02a2b922b733943af8e534)
+        circle_marker_a770b94cd75311ac131e1b0e4eb84eb9.bindPopup(popup_82de6198abe862ff26f19fd503e08fe1)
         ;
 
         
     
     
-            var circle_marker_e88b4e957e930c6ca69da36ad5301f6b = L.circleMarker(
+            var circle_marker_4fe4920aadf6723540f765db85d5fa51 = L.circleMarker(
                 [38.4143, 73.9144],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8.6, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_f2a44896b2926f4de2e8d26fe625eabd = L.popup({
+        var popup_d6249f0ff79f7990aadb8b488db30442 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_f613de7e4c317ac2c9538efa7d23aafc = $(`<div id="html_f613de7e4c317ac2c9538efa7d23aafc" style="width: 100.0%; height: 100.0%;">         <b>27 km N of Murghob, Tajikistan</b><br>         Magnitude: 4.3<br>         Depth: 142.531 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69m" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_f2a44896b2926f4de2e8d26fe625eabd.setContent(html_f613de7e4c317ac2c9538efa7d23aafc);
+                var html_c7b77bdeb4d0785010dd59419b62352a = $(`<div id="html_c7b77bdeb4d0785010dd59419b62352a" style="width: 100.0%; height: 100.0%;">         <b>27 km N of Murghob, Tajikistan</b><br>         Magnitude: 4.3<br>         Depth: 142.531 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69m" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_d6249f0ff79f7990aadb8b488db30442.setContent(html_c7b77bdeb4d0785010dd59419b62352a);
             
         
 
-        circle_marker_e88b4e957e930c6ca69da36ad5301f6b.bindPopup(popup_f2a44896b2926f4de2e8d26fe625eabd)
+        circle_marker_4fe4920aadf6723540f765db85d5fa51.bindPopup(popup_d6249f0ff79f7990aadb8b488db30442)
         ;
 
         
     
     
-            var circle_marker_dec24b7d23de25ecf8176dfbf699d5ac = L.circleMarker(
+            var circle_marker_463ad0da4b609ef3cf511497b7abaa3f = L.circleMarker(
                 [59.3096, 164.2648],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.6, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_c9ce356a8b00cc8d7e5e88051f827013 = L.popup({
+        var popup_91539aafc35498bbee59121f1fbf895d = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_59646349f600f97aea6ca67984027dd1 = $(`<div id="html_59646349f600f97aea6ca67984027dd1" style="width: 100.0%; height: 100.0%;">         <b>68 km E of Ossora, Russia</b><br>         Magnitude: 4.8<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_c9ce356a8b00cc8d7e5e88051f827013.setContent(html_59646349f600f97aea6ca67984027dd1);
+                var html_2713653d93dd04875340f4395220f9ca = $(`<div id="html_2713653d93dd04875340f4395220f9ca" style="width: 100.0%; height: 100.0%;">         <b>68 km E of Ossora, Russia</b><br>         Magnitude: 4.8<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_91539aafc35498bbee59121f1fbf895d.setContent(html_2713653d93dd04875340f4395220f9ca);
             
         
 
-        circle_marker_dec24b7d23de25ecf8176dfbf699d5ac.bindPopup(popup_c9ce356a8b00cc8d7e5e88051f827013)
+        circle_marker_463ad0da4b609ef3cf511497b7abaa3f.bindPopup(popup_91539aafc35498bbee59121f1fbf895d)
         ;
 
         
     
     
-            var circle_marker_12ca13e68ee8e6c7ef0daba861fe1b2a = L.circleMarker(
+            var circle_marker_107a59c1b4f606596283e14f81445b14 = L.circleMarker(
                 [5.4061, 125.3333],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_24af6deb132b278f2291440c56cba4e9 = L.popup({
+        var popup_5f2e1895c4bb601fcd39c4df039993d6 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_d9499c1dbefe2ca4dfb04ef408382ea9 = $(`<div id="html_d9499c1dbefe2ca4dfb04ef408382ea9" style="width: 100.0%; height: 100.0%;">         <b>14 km W of Sarangani, Philippines</b><br>         Magnitude: 4.7<br>         Depth: 77.804 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_24af6deb132b278f2291440c56cba4e9.setContent(html_d9499c1dbefe2ca4dfb04ef408382ea9);
+                var html_96c65f9b093946491f5a7d39b1fff476 = $(`<div id="html_96c65f9b093946491f5a7d39b1fff476" style="width: 100.0%; height: 100.0%;">         <b>14 km W of Sarangani, Philippines</b><br>         Magnitude: 4.7<br>         Depth: 77.804 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u694" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_5f2e1895c4bb601fcd39c4df039993d6.setContent(html_96c65f9b093946491f5a7d39b1fff476);
             
         
 
-        circle_marker_12ca13e68ee8e6c7ef0daba861fe1b2a.bindPopup(popup_24af6deb132b278f2291440c56cba4e9)
+        circle_marker_107a59c1b4f606596283e14f81445b14.bindPopup(popup_5f2e1895c4bb601fcd39c4df039993d6)
         ;
 
         
     
     
-            var circle_marker_05039e29662037b401b90ff5c9f41345 = L.circleMarker(
+            var circle_marker_c0c764981788187b3b65f60a718f2f8c = L.circleMarker(
                 [26.1751, 129.6835],
                 {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 9.4, "stroke": true, "weight": 3}
-            ).addTo(map_d86ccb287d4e41979f7ceb8cd1b60850);
+            ).addTo(map_f7ddfc0a329a2ddb1566108de2ee91be);
         
     
-        var popup_d8664cb8bb5b386001354769e9ad12e1 = L.popup({
+        var popup_3bcee274ca50588921eba5afbf9278d9 = L.popup({
   "maxWidth": 300,
 });
 
         
             
-                var html_42b3ba47d2f1d899591d84ca70315315 = $(`<div id="html_42b3ba47d2f1d899591d84ca70315315" style="width: 100.0%; height: 100.0%;">         <b>161 km ESE of Taira, Japan</b><br>         Magnitude: 4.7<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693" target="_blank">USGS event page</a>         </div>`)[0];
-                popup_d8664cb8bb5b386001354769e9ad12e1.setContent(html_42b3ba47d2f1d899591d84ca70315315);
+                var html_9b94f0122e601e180780b33cbb67833d = $(`<div id="html_9b94f0122e601e180780b33cbb67833d" style="width: 100.0%; height: 100.0%;">         <b>161 km ESE of Taira, Japan</b><br>         Magnitude: 4.7<br>         Depth: 10 km<br>         <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u693" target="_blank">USGS event page</a>         </div>`)[0];
+                popup_3bcee274ca50588921eba5afbf9278d9.setContent(html_9b94f0122e601e180780b33cbb67833d);
             
         
 
-        circle_marker_05039e29662037b401b90ff5c9f41345.bindPopup(popup_d8664cb8bb5b386001354769e9ad12e1)
+        circle_marker_c0c764981788187b3b65f60a718f2f8c.bindPopup(popup_3bcee274ca50588921eba5afbf9278d9)
         ;
 
         
