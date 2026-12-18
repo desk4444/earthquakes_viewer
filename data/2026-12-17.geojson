@@ -1,0 +1,501 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1797594075000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-17&endtime=2026-12-18&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 12
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "South Sandwich Islands region",
+        "time": 1797533840125,
+        "updated": 1797535678040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usd001616m&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "d001616m",
+        "ids": ",usd001616m,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 50,
+        "dmin": 7.591,
+        "rms": 0.62,
+        "gap": 89,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.6355,
+          -58.9473,
+          103.648
+        ]
+      },
+      "id": "usd001616m"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "Bonin Islands, Japan region",
+        "time": 1797526394201,
+        "updated": 1797527504040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6uf&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u6uf",
+        "ids": ",us7000u6uf,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 95,
+        "dmin": 7.576,
+        "rms": 0.73,
+        "gap": 110,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - Bonin Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.6236,
+          27.964,
+          511.107
+        ]
+      },
+      "id": "us7000u6uf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "94 km N of Ruteng, Indonesia",
+        "time": 1797522146109,
+        "updated": 1797523202040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6td&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u6td",
+        "ids": ",us7000u6td,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 2.807,
+        "rms": 0.63,
+        "gap": 129,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 94 km N of Ruteng, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.4365,
+          -7.7548,
+          10
+        ]
+      },
+      "id": "us7000u6td"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "80 km N of Ruteng, Indonesia",
+        "time": 1797518217427,
+        "updated": 1797520312040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6t1&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u6t1",
+        "ids": ",us7000u6t1,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 79,
+        "dmin": 2.917,
+        "rms": 0.76,
+        "gap": 65,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 80 km N of Ruteng, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.3596,
+          -7.8869,
+          13.121
+        ]
+      },
+      "id": "us7000u6t1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "140 km SSE of Perryville, Alaska",
+        "time": 1797512330117,
+        "updated": 1797526111090,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxlqfo",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yxlqfo&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.357,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026yxlqfo",
+        "ids": ",aka2026yxlqfo,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 35,
+        "dmin": 1.4,
+        "rms": 0.7,
+        "gap": 207,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 140 km SSE of Perryville, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -158.15,
+          54.785,
+          8.1
+        ]
+      },
+      "id": "aka2026yxlqfo"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "93 km S of Adak, Alaska",
+        "time": 1797509226898,
+        "updated": 1797546455790,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxjxho",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yxjxho&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.557,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "ak",
+        "code": "a2026yxjxho",
+        "ids": ",aka2026yxjxho,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 34,
+        "dmin": 0.8,
+        "rms": 0.8,
+        "gap": 241,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.1 - 93 km S of Adak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.512,
+          51.04,
+          10.2
+        ]
+      },
+      "id": "aka2026yxjxho"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "167 km SSE of King Cove, Alaska",
+        "time": 1797503111042,
+        "updated": 1797546830025,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6s0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6s0&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.347,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u6s0",
+        "ids": ",aka2026yxgmzw,us7000u6s0,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 83,
+        "dmin": 1.752,
+        "rms": 1,
+        "gap": 163,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 167 km SSE of King Cove, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -161.1537,
+          53.7164,
+          10
+        ]
+      },
+      "id": "us7000u6s0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "174 km SSE of Alo, Wallis and Futuna",
+        "time": 1797499676952,
+        "updated": 1797500752040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rt",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6rt&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u6rt",
+        "ids": ",us7000u6rt,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 3.077,
+        "rms": 0.85,
+        "gap": 62,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 174 km SSE of Alo, Wallis and Futuna"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.5108,
+          -15.7773,
+          418.973
+        ]
+      },
+      "id": "us7000u6rt"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "south of Africa",
+        "time": 1797495527039,
+        "updated": 1797496571040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6rk",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6rk&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u6rk",
+        "ids": ",us7000u6rk,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 36,
+        "dmin": 20.649,
+        "rms": 0.59,
+        "gap": 102,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - south of Africa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25.7779,
+          -52.726,
+          10
+        ]
+      },
+      "id": "us7000u6rk"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "278 km WNW of Pangai, Tonga",
+        "time": 1797490274550,
+        "updated": 1797492420040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ra",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6ra&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u6ra",
+        "ids": ",us7000u6ra,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 25,
+        "dmin": 4.414,
+        "rms": 1.05,
+        "gap": 89,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 278 km WNW of Pangai, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.9054,
+          -19.1166,
+          320.875
+        ]
+      },
+      "id": "us7000u6ra"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "33 km ENE of Cami\u00f1a, Chile",
+        "time": 1797485254254,
+        "updated": 1797489908040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6r1",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6r1&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u6r1",
+        "ids": ",us7000u6r1,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 35,
+        "dmin": 0.924,
+        "rms": 0.96,
+        "gap": 84,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 33 km ENE of Cami\u00f1a, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.1299,
+          -19.212,
+          117.373
+        ]
+      },
+      "id": "us7000u6r1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "47 km WSW of Arauco, Argentina",
+        "time": 1797476769289,
+        "updated": 1797477667040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6qr",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6qr&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u6qr",
+        "ids": ",us7000u6qr,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 36,
+        "dmin": 2.778,
+        "rms": 1.19,
+        "gap": 93,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 47 km WSW of Arauco, Argentina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.2459,
+          -28.7328,
+          141.72
+        ]
+      },
+      "id": "us7000u6qr"
+    }
+  ],
+  "bbox": [
+    -177.5108,
+    -58.9473,
+    8.1,
+    139.6236,
+    54.785,
+    511.107
+  ]
+}
