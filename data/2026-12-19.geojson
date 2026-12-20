@@ -1,0 +1,901 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1797765407000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-19&endtime=2026-12-20&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 22
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "57 km SW of Port-Vila, Vanuatu",
+        "time": 1797718673262,
+        "updated": 1797721380040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bx",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7bx&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u7bx",
+        "ids": ",us7000u7bx,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 30,
+        "dmin": 4.219,
+        "rms": 0.7,
+        "gap": 99,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 57 km SW of Port-Vila, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.9554,
+          -18.1242,
+          35
+        ]
+      },
+      "id": "us7000u7bx"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "105 km SSE of Lata, Solomon Islands",
+        "time": 1797717375341,
+        "updated": 1797718723040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bu",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7bu&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u7bu",
+        "ids": ",us7000u7bu,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 22,
+        "dmin": 6.424,
+        "rms": 0.65,
+        "gap": 153,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 105 km SSE of Lata, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          166.0975,
+          -11.6288,
+          74.967
+        ]
+      },
+      "id": "us7000u7bu"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.8,
+        "place": "34 km ESE of Erci\u015f, Turkey",
+        "time": 1797716182332,
+        "updated": 1797742518186,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7bn&format=geojson",
+        "felt": 12,
+        "cdi": 4.2,
+        "mmi": 7.962,
+        "alert": "yellow",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 655,
+        "net": "us",
+        "code": "7000u7bn",
+        "ids": ",us7000u7bn,usauto7000u7bn,",
+        "sources": ",us,usauto,",
+        "types": ",dyfi,ground-failure,internal-moment-tensor,losspager,origin,phase-data,shakemap,",
+        "nst": 78,
+        "dmin": 0.793,
+        "rms": 0.77,
+        "gap": 54,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.8 - 34 km ESE of Erci\u015f, Turkey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          43.7259,
+          38.91,
+          10
+        ]
+      },
+      "id": "us7000u7bn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "102 km NE of Kuji, Japan",
+        "time": 1797715879253,
+        "updated": 1797724100040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7bm&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u7bm",
+        "ids": ",us7000u7bm,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 32,
+        "dmin": 1.196,
+        "rms": 0.96,
+        "gap": 95,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 102 km NE of Kuji, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.6349,
+          40.8317,
+          53.072
+        ]
+      },
+      "id": "us7000u7bm"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "181 km SSW of Severo-Kuril\u2019sk, Russia",
+        "time": 1797713599061,
+        "updated": 1797714845040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bi",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7bi&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u7bi",
+        "ids": ",us7000u7bi,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 65,
+        "dmin": 4.255,
+        "rms": 0.81,
+        "gap": 137,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 181 km SSW of Severo-Kuril\u2019sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.1675,
+          49.1678,
+          61.97
+        ]
+      },
+      "id": "us7000u7bi"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "18 km WNW of Kalkan, Turkey",
+        "time": 1797712995855,
+        "updated": 1797715307040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7bh&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u7bh",
+        "ids": ",us7000u7bh,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 0.685,
+        "rms": 1.03,
+        "gap": 134,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 18 km WNW of Kalkan, Turkey"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.2311,
+          36.3339,
+          42.7
+        ]
+      },
+      "id": "us7000u7bh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "220 km E of Levuka, Fiji",
+        "time": 1797708537656,
+        "updated": 1797709684040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b9",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7b9&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u7b9",
+        "ids": ",us7000u7b9,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 78,
+        "dmin": 2.304,
+        "rms": 0.54,
+        "gap": 79,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 220 km E of Levuka, Fiji"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.6238,
+          -17.7595,
+          585.767
+        ]
+      },
+      "id": "us7000u7b9"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "Kermadec Islands, New Zealand",
+        "time": 1797704999491,
+        "updated": 1797706615040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7b4&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u7b4",
+        "ids": ",us7000u7b4,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 51,
+        "dmin": 0.708,
+        "rms": 0.47,
+        "gap": 71,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - Kermadec Islands, New Zealand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.6966,
+          -29.0162,
+          213.822
+        ]
+      },
+      "id": "us7000u7b4"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "271 km ESE of Attu Station, Alaska",
+        "time": 1797700129681,
+        "updated": 1797707268748,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7au",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7au&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.163,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u7au",
+        "ids": ",aka2026zbmafv,us7000u7au,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 88,
+        "dmin": 1.234,
+        "rms": 0.72,
+        "gap": 120,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 271 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.6493,
+          51.6404,
+          10
+        ]
+      },
+      "id": "us7000u7au"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "294 km E of Levuka, Fiji",
+        "time": 1797691413467,
+        "updated": 1797692451040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7af&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u7af",
+        "ids": ",us7000u7af,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 57,
+        "dmin": 3.071,
+        "rms": 0.89,
+        "gap": 81,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 294 km E of Levuka, Fiji"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.9005,
+          -18.1089,
+          525.171
+        ]
+      },
+      "id": "us7000u7af"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "132 km N of Lae, Papua New Guinea",
+        "time": 1797691160993,
+        "updated": 1797699518040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ae",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7ae&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u7ae",
+        "ids": ",us7000u7ae,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 42,
+        "dmin": 3.471,
+        "rms": 0.96,
+        "gap": 120,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 132 km N of Lae, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          147.0957,
+          -5.5269,
+          183.341
+        ]
+      },
+      "id": "us7000u7ae"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "61 km WNW of La Ligua, Chile",
+        "time": 1797691101762,
+        "updated": 1797698857040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ad",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7ad&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u7ad",
+        "ids": ",us7000u7ad,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 25,
+        "dmin": 0.76,
+        "rms": 0.72,
+        "gap": 186,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 61 km WNW of La Ligua, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.8391,
+          -32.2451,
+          35.453
+        ]
+      },
+      "id": "us7000u7ad"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "45 km S of Jurm, Afghanistan",
+        "time": 1797689638751,
+        "updated": 1797692597040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7ac&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u7ac",
+        "ids": ",us7000u7ac,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 124,
+        "dmin": 2.242,
+        "rms": 0.81,
+        "gap": 31,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 45 km S of Jurm, Afghanistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.8944,
+          36.46,
+          210.61
+        ]
+      },
+      "id": "us7000u7ac"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "43 km SE of Astyp\u00e1laia, Greece",
+        "time": 1797669045439,
+        "updated": 1797672256040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79f",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u79f&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u79f",
+        "ids": ",us7000u79f,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 195,
+        "dmin": 0.819,
+        "rms": 0.62,
+        "gap": 50,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 43 km SE of Astyp\u00e1laia, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6955,
+          36.2756,
+          127.872
+        ]
+      },
+      "id": "us7000u79f"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "170 km ESE of Kimbe, Papua New Guinea",
+        "time": 1797668579141,
+        "updated": 1797675988040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u79d",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u79d&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u79d",
+        "ids": ",us7000u79d,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 2.071,
+        "rms": 0.36,
+        "gap": 166,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 170 km ESE of Kimbe, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          151.5398,
+          -6.181,
+          10
+        ]
+      },
+      "id": "us7000u79d"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "29 km ENE of Palekastro, Greece",
+        "time": 1797661019489,
+        "updated": 1797670132040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78k",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u78k&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u78k",
+        "ids": ",us7000u78k,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 0.558,
+        "rms": 0.52,
+        "gap": 148,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 29 km ENE of Palekastro, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5693,
+          35.2683,
+          10
+        ]
+      },
+      "id": "us7000u78k"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.7,
+        "place": "252 km SE of Masohi, Indonesia",
+        "time": 1797660181622,
+        "updated": 1797747026508,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78j",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u78j&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.732,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 500,
+        "net": "us",
+        "code": "7000u78j",
+        "ids": ",usauto7000u78j,us7000u78j,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,losspager,origin,phase-data,shakemap,",
+        "nst": 72,
+        "dmin": 7.767,
+        "rms": 0.62,
+        "gap": 36,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.7 - 252 km SE of Masohi, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.4188,
+          -5.059,
+          10
+        ]
+      },
+      "id": "us7000u78j"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "44 km SSE of Champerico, Guatemala",
+        "time": 1797658973637,
+        "updated": 1797667962040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78h",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u78h&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u78h",
+        "ids": ",us7000u78h,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 87,
+        "dmin": 1.866,
+        "rms": 0.69,
+        "gap": 200,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 44 km SSE of Champerico, Guatemala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.7017,
+          13.9482,
+          35
+        ]
+      },
+      "id": "us7000u78h"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.5,
+        "place": "56 km S of Champerico, Guatemala",
+        "time": 1797656206701,
+        "updated": 1797742932529,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78e",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u78e&format=geojson",
+        "felt": 8,
+        "cdi": 3.4,
+        "mmi": 4.348,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 468,
+        "net": "us",
+        "code": "7000u78e",
+        "ids": ",us7000u78e,usauto7000u78e,",
+        "sources": ",us,usauto,",
+        "types": ",dyfi,internal-moment-tensor,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 56,
+        "dmin": 2.076,
+        "rms": 1.57,
+        "gap": 149,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.5 - 56 km S of Champerico, Guatemala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.9133,
+          13.7809,
+          35
+        ]
+      },
+      "id": "us7000u78e"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.3,
+        "place": "45 km SSE of Champerico, Guatemala",
+        "time": 1797653551922,
+        "updated": 1797688279497,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u78b",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u78b&format=geojson",
+        "felt": 6,
+        "cdi": 4.1,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 435,
+        "net": "us",
+        "code": "7000u78b",
+        "ids": ",us7000u78b,usauto7000u78b,",
+        "sources": ",us,usauto,",
+        "types": ",dyfi,internal-moment-tensor,moment-tensor,origin,phase-data,",
+        "nst": 60,
+        "dmin": 1.985,
+        "rms": 1.55,
+        "gap": 159,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.3 - 45 km SSE of Champerico, Guatemala"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -91.8242,
+          13.8943,
+          35
+        ]
+      },
+      "id": "us7000u78b"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "16 km S of Nyaungdon, Burma (Myanmar)",
+        "time": 1797652835529,
+        "updated": 1797707851097,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u789",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u789&format=geojson",
+        "felt": 2,
+        "cdi": 2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u789",
+        "ids": ",us7000u789,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 32,
+        "dmin": 3.25,
+        "rms": 0.52,
+        "gap": 99,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 16 km S of Nyaungdon, Burma (Myanmar)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          95.6609,
+          16.9002,
+          10
+        ]
+      },
+      "id": "us7000u789"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "92 km S of Adak, Alaska",
+        "time": 1797650375946,
+        "updated": 1797689532873,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zakizs",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zakizs&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.586,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "ak",
+        "code": "a2026zakizs",
+        "ids": ",aka2026zakizs,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 46,
+        "dmin": 0.8,
+        "rms": 0.9,
+        "gap": 223,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.2 - 92 km S of Adak, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -176.418,
+          51.058,
+          12.8
+        ]
+      },
+      "id": "aka2026zakizs"
+    }
+  ],
+  "bbox": [
+    -178.6966,
+    -32.2451,
+    10,
+    176.6493,
+    51.6404,
+    585.767
+  ]
+}
