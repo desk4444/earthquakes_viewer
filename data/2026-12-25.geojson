@@ -1,0 +1,741 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1798286422000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-25&endtime=2026-12-26&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 18
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "280 km ESE of Attu Station, Alaska",
+        "time": 1798237998042,
+        "updated": 1798242793569,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8k5",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8k5&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.152,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8k5",
+        "ids": ",aka2026zmyyvx,us7000u8k5,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 39,
+        "dmin": 1.082,
+        "rms": 0.81,
+        "gap": 158,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 280 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.8662,
+          51.7232,
+          10
+        ]
+      },
+      "id": "us7000u8k5"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.5,
+        "place": "199 km N of Palu, Indonesia",
+        "time": 1798235543612,
+        "updated": 1798243243386,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8jv&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 4.533,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 465,
+        "net": "us",
+        "code": "7000u8jv",
+        "ids": ",usauto7000u8jv,us7000u8jv,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,losspager,origin,phase-data,shakemap,",
+        "nst": 64,
+        "dmin": 5.871,
+        "rms": 0.89,
+        "gap": 56,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.5 - 199 km N of Palu, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          119.93,
+          0.8933,
+          35
+        ]
+      },
+      "id": "us7000u8jv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "230 km E of Levuka, Fiji",
+        "time": 1798233855348,
+        "updated": 1798236569040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8jq",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8jq&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8jq",
+        "ids": ",us7000u8jq,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 48,
+        "dmin": 2.484,
+        "rms": 0.7,
+        "gap": 122,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 230 km E of Levuka, Fiji"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.5141,
+          -17.9279,
+          598.784
+        ]
+      },
+      "id": "us7000u8jq"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "288 km WSW of Tual, Indonesia",
+        "time": 1798229958161,
+        "updated": 1798232285040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8je",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8je&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u8je",
+        "ids": ",us7000u8je,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 6.321,
+        "rms": 0.66,
+        "gap": 74,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 288 km WSW of Tual, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.3128,
+          -6.5345,
+          51.721
+        ]
+      },
+      "id": "us7000u8je"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "95 km W of El Aguilar, Argentina",
+        "time": 1798226623912,
+        "updated": 1798231474040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8j3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8j3&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "7000u8j3",
+        "ids": ",us7000u8j3,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 48,
+        "dmin": 1.469,
+        "rms": 1.35,
+        "gap": 61,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - 95 km W of El Aguilar, Argentina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.614,
+          -23.2388,
+          205.525
+        ]
+      },
+      "id": "us7000u8j3"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "157 km NW of Lorino, Russia",
+        "time": 1798221088311,
+        "updated": 1798232609021,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmppqc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zmppqc&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 4.029,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026zmppqc",
+        "ids": ",aka2026zmppqc,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 17,
+        "dmin": 3.6,
+        "rms": 0.9,
+        "gap": 269,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 157 km NW of Lorino, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.671,
+          66.665,
+          16.8
+        ]
+      },
+      "id": "aka2026zmppqc"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "3 km N of Guge\u015fti, Romania",
+        "time": 1798213991614,
+        "updated": 1798232481040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ib",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8ib&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u8ib",
+        "ids": ",us7000u8ib,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 25,
+        "dmin": 1.458,
+        "rms": 0.98,
+        "gap": 72,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - 3 km N of Guge\u015fti, Romania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          27.1296,
+          45.5967,
+          10
+        ]
+      },
+      "id": "us7000u8ib"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "35 km E of Yakutat, Alaska",
+        "time": 1798213654000,
+        "updated": 1798214345361,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/attqlyja",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=attqlyja&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 1,
+        "sig": 259,
+        "net": "at",
+        "code": "tqlyja",
+        "ids": ",attqlyja,",
+        "sources": ",at,",
+        "types": ",impact-link,origin,",
+        "nst": 4,
+        "dmin": 0.01616968,
+        "rms": 0.01,
+        "gap": 71,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.1 - 35 km E of Yakutat, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -139.1,
+          59.6,
+          8
+        ]
+      },
+      "id": "attqlyja"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "37 km E of Yakutat, Alaska",
+        "time": 1798213596805,
+        "updated": 1798221223597,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zmlkgb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zmlkgb&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 4.439,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026zmlkgb",
+        "ids": ",us7000u8i9,aka2026zmlkgb,",
+        "sources": ",us,ak,",
+        "types": ",losspager,origin,phase-data,shakemap,",
+        "nst": 144,
+        "dmin": 1.6,
+        "rms": 0.9,
+        "gap": 112,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 37 km E of Yakutat, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -139.073,
+          59.526,
+          5
+        ]
+      },
+      "id": "aka2026zmlkgb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "135 km SW of Puerto Madero, Mexico",
+        "time": 1798211896354,
+        "updated": 1798213737040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8i2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8i2&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u8i2",
+        "ids": ",us7000u8i2,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 40,
+        "dmin": 2.698,
+        "rms": 0.98,
+        "gap": 215,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 135 km SW of Puerto Madero, Mexico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -93.2365,
+          13.787,
+          10
+        ]
+      },
+      "id": "us7000u8i2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "74 km E of Kyzyl-Eshme, Kyrgyzstan",
+        "time": 1798210002817,
+        "updated": 1798231677040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8hq",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8hq&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u8hq",
+        "ids": ",us7000u8hq,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 26,
+        "dmin": 0.955,
+        "rms": 1.25,
+        "gap": 136,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 74 km E of Kyzyl-Eshme, Kyrgyzstan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1362,
+          39.5516,
+          10
+        ]
+      },
+      "id": "us7000u8hq"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "South Sandwich Islands region",
+        "time": 1798199156417,
+        "updated": 1798200329040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8gw",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8gw&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u8gw",
+        "ids": ",us7000u8gw,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 45,
+        "dmin": 5.299,
+        "rms": 0.91,
+        "gap": 86,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.7758,
+          -56.0527,
+          114.591
+        ]
+      },
+      "id": "us7000u8gw"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "173 km ESE of Gizo, Solomon Islands",
+        "time": 1798190196739,
+        "updated": 1798191196040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8fv&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u8fv",
+        "ids": ",usauto7000u8fv,us7000u8fv,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,origin,phase-data,",
+        "nst": 48,
+        "dmin": 1.833,
+        "rms": 0.71,
+        "gap": 74,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.1 - 173 km ESE of Gizo, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          158.1527,
+          -8.9773,
+          10
+        ]
+      },
+      "id": "us7000u8fv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "117 km NNW of Hirara, Japan",
+        "time": 1798187197205,
+        "updated": 1798189744040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8fm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8fm&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8fm",
+        "ids": ",us7000u8fm,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 34,
+        "dmin": 1.445,
+        "rms": 0.96,
+        "gap": 97,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 117 km NNW of Hirara, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          124.7601,
+          25.7479,
+          10
+        ]
+      },
+      "id": "us7000u8fm"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "41 km W of Anchor Point, Alaska",
+        "time": 1798182740770,
+        "updated": 1798192998023,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlughb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zlughb&format=geojson",
+        "felt": 1,
+        "cdi": 2.9,
+        "mmi": 2.398,
+        "alert": null,
+        "status": "automatic",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026zlughb",
+        "ids": ",aka2026zlughb,us7000u8fg,",
+        "sources": ",ak,us,",
+        "types": ",dyfi,origin,phase-data,shakemap,",
+        "nst": 221,
+        "dmin": 0.3,
+        "rms": 0.9,
+        "gap": 75,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 41 km W of Anchor Point, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -152.574,
+          59.808,
+          105.6
+        ]
+      },
+      "id": "aka2026zlughb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "297 km ESE of Attu Station, Alaska",
+        "time": 1798175010019,
+        "updated": 1798192570596,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zlpyqj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zlpyqj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.61,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "ak",
+        "code": "a2026zlpyqj",
+        "ids": ",aka2026zlpyqj,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 31,
+        "dmin": 1.1,
+        "rms": 0.7,
+        "gap": 330,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.3 - 297 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.878,
+          51.44,
+          1.2
+        ]
+      },
+      "id": "aka2026zlpyqj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "93 km SSW of Atocha, Bolivia",
+        "time": 1798169353181,
+        "updated": 1798172101040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ep",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8ep&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u8ep",
+        "ids": ",us7000u8ep,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 1.89,
+        "rms": 0.88,
+        "gap": 111,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 93 km SSW of Atocha, Bolivia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.6767,
+          -21.6658,
+          236.364
+        ]
+      },
+      "id": "us7000u8ep"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "17 km WSW of Orkney, South Africa",
+        "time": 1798166829136,
+        "updated": 1798198578911,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ek",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8ek&format=geojson",
+        "felt": 11,
+        "cdi": 6,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 361,
+        "net": "us",
+        "code": "7000u8ek",
+        "ids": ",us7000u8ek,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 39,
+        "dmin": 1.912,
+        "rms": 0.77,
+        "gap": 53,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 17 km WSW of Orkney, South Africa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5181,
+          -27.0567,
+          10
+        ]
+      },
+      "id": "us7000u8ek"
+    }
+  ],
+  "bbox": [
+    -178.5141,
+    -56.0527,
+    1.2,
+    176.878,
+    66.665,
+    598.784
+  ]
+}
