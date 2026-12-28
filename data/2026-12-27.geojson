@@ -1,0 +1,1021 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1798469803000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-27&endtime=2026-12-28&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 25
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "31 km WNW of Fry, Greece",
+        "time": 1798410636739,
+        "updated": 1798417541040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ww",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8ww&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u8ww",
+        "ids": ",us7000u8ww,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 53,
+        "dmin": 0.452,
+        "rms": 0.47,
+        "gap": 47,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 31 km WNW of Fry, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6068,
+          35.527,
+          10
+        ]
+      },
+      "id": "us7000u8ww"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "31 km SW of Ashk\u0101sham, Afghanistan",
+        "time": 1798409498834,
+        "updated": 1798420649000,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wt",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8wt&format=geojson",
+        "felt": 4,
+        "cdi": 2.5,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 386,
+        "net": "us",
+        "code": "7000u8wt",
+        "ids": ",us7000u8wt,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 104,
+        "dmin": 2.994,
+        "rms": 0.82,
+        "gap": 23,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 31 km SW of Ashk\u0101sham, Afghanistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.2612,
+          36.5095,
+          223.919
+        ]
+      },
+      "id": "us7000u8wt"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.3,
+        "place": "43 km NW of Fry, Greece",
+        "time": 1798409046382,
+        "updated": 1798438429182,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wr",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8wr&format=geojson",
+        "felt": 1,
+        "cdi": 4.1,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 433,
+        "net": "us",
+        "code": "7000u8wr",
+        "ids": ",us7000u8wr,usauto7000u8wr,",
+        "sources": ",us,usauto,",
+        "types": ",dyfi,internal-moment-tensor,origin,phase-data,",
+        "nst": 87,
+        "dmin": 0.523,
+        "rms": 0.59,
+        "gap": 47,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.3 - 43 km NW of Fry, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.53,
+          35.644,
+          10
+        ]
+      },
+      "id": "us7000u8wr"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.7,
+        "place": "234 km WSW of Kavieng, Papua New Guinea",
+        "time": 1798407813640,
+        "updated": 1798469001293,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wl",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8wl&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 0,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 500,
+        "net": "us",
+        "code": "7000u8wl",
+        "ids": ",us7000u8wl,",
+        "sources": ",us,",
+        "types": ",losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 50,
+        "dmin": 2.106,
+        "rms": 0.47,
+        "gap": 100,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.7 - 234 km WSW of Kavieng, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.8987,
+          -3.5039,
+          10
+        ]
+      },
+      "id": "us7000u8wl"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "133 km SW of Merizo Village, Guam",
+        "time": 1798407607858,
+        "updated": 1798451416672,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wk",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8wk&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 0,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u8wk",
+        "ids": ",us7000u8wk,",
+        "sources": ",us,",
+        "types": ",event-sequence,losspager,oaf,origin,phase-data,shakemap,",
+        "nst": 67,
+        "dmin": 3.375,
+        "rms": 0.6,
+        "gap": 66,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 133 km SW of Merizo Village, Guam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          143.6892,
+          12.5296,
+          35
+        ]
+      },
+      "id": "us7000u8wk"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.8,
+        "place": "216 km SE of Lorengau, Papua New Guinea",
+        "time": 1798406959461,
+        "updated": 1798469728582,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8wj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 0,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 518,
+        "net": "us",
+        "code": "7000u8wj",
+        "ids": ",usauto7000u8wj,us7000u8wj,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 84,
+        "dmin": 1.864,
+        "rms": 0.58,
+        "gap": 75,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.8 - 216 km SE of Lorengau, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          148.7332,
+          -3.3242,
+          10
+        ]
+      },
+      "id": "us7000u8wj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "36 km WNW of Fry, Greece",
+        "time": 1798405605110,
+        "updated": 1798439603042,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wi",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8wi&format=geojson",
+        "felt": 3,
+        "cdi": 3.4,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 370,
+        "net": "us",
+        "code": "7000u8wi",
+        "ids": ",us7000u8wi,usauto7000u8wi,",
+        "sources": ",us,usauto,",
+        "types": ",dyfi,internal-moment-tensor,origin,phase-data,",
+        "nst": 53,
+        "dmin": 0.48,
+        "rms": 0.79,
+        "gap": 45,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 4.9 - 36 km WNW of Fry, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5743,
+          35.5881,
+          10
+        ]
+      },
+      "id": "us7000u8wi"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "Kermadec Islands region",
+        "time": 1798404627216,
+        "updated": 1798407327040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8wc&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u8wc",
+        "ids": ",us7000u8wc,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 37,
+        "dmin": 2.948,
+        "rms": 0.93,
+        "gap": 135,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - Kermadec Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.699,
+          -31.371,
+          448.032
+        ]
+      },
+      "id": "us7000u8wc"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "Banda Sea",
+        "time": 1798403578193,
+        "updated": 1798404897040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8wa",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8wa&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u8wa",
+        "ids": ",us7000u8wa,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 6.338,
+        "rms": 0.87,
+        "gap": 80,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - Banda Sea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          129.8352,
+          -6.5956,
+          177.272
+        ]
+      },
+      "id": "us7000u8wa"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "91 km SW of Atka, Alaska",
+        "time": 1798396972035,
+        "updated": 1798422335189,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqjibs",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zqjibs&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.628,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "ak",
+        "code": "a2026zqjibs",
+        "ids": ",aka2026zqjibs,",
+        "sources": ",ak,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 37,
+        "dmin": 0.7,
+        "rms": 0.9,
+        "gap": 214,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.0 - 91 km SW of Atka, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -175.087,
+          51.584,
+          13
+        ]
+      },
+      "id": "aka2026zqjibs"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "68 km ESE of Maleyevsk, Kazakhstan",
+        "time": 1798379947547,
+        "updated": 1798385950040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8uh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8uh&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u8uh",
+        "ids": ",us7000u8uh,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 2.146,
+        "rms": 0.94,
+        "gap": 103,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 68 km ESE of Maleyevsk, Kazakhstan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.1826,
+          49.5963,
+          29.806
+        ]
+      },
+      "id": "us7000u8uh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "47 km NNE of Chamba, India",
+        "time": 1798374543508,
+        "updated": 1798392723788,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tp",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8tp&format=geojson",
+        "felt": 7,
+        "cdi": 4.6,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 373,
+        "net": "us",
+        "code": "7000u8tp",
+        "ids": ",us7000u8tp,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 48,
+        "dmin": 2.687,
+        "rms": 1.08,
+        "gap": 80,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - 47 km NNE of Chamba, India"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.3612,
+          32.9329,
+          10
+        ]
+      },
+      "id": "us7000u8tp"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "Reykjanes Ridge",
+        "time": 1798372042498,
+        "updated": 1798373246040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8tj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u8tj",
+        "ids": ",us7000u8tj,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 64,
+        "dmin": 8.937,
+        "rms": 1.09,
+        "gap": 50,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.0 - Reykjanes Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -32.7721,
+          57.7208,
+          10
+        ]
+      },
+      "id": "us7000u8tj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "Reykjanes Ridge",
+        "time": 1798370868593,
+        "updated": 1798374385040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8tg&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u8tg",
+        "ids": ",us7000u8tg,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 45,
+        "dmin": 14.956,
+        "rms": 0.99,
+        "gap": 132,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - Reykjanes Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -32.8488,
+          57.8537,
+          10
+        ]
+      },
+      "id": "us7000u8tg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "41 km ENE of Palca, Peru",
+        "time": 1798367033874,
+        "updated": 1798374847040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8t8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8t8&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8t8",
+        "ids": ",us7000u8t8,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 0.126,
+        "rms": 0.75,
+        "gap": 98,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 41 km ENE of Palca, Peru"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.5829,
+          -17.6701,
+          159.517
+        ]
+      },
+      "id": "us7000u8t8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "South Sandwich Islands region",
+        "time": 1798360890972,
+        "updated": 1798362063040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8sg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8sg&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u8sg",
+        "ids": ",us7000u8sg,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 17.194,
+        "rms": 0.89,
+        "gap": 90,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -27.9694,
+          -60.0381,
+          149.949
+        ]
+      },
+      "id": "us7000u8sg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "175 km WSW of Sagres, Portugal",
+        "time": 1798352875469,
+        "updated": 1798359959040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8s7",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8s7&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8s7",
+        "ids": ",us7000u8s7,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 19,
+        "dmin": 3.955,
+        "rms": 0.75,
+        "gap": 126,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 175 km WSW of Sagres, Portugal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -10.6515,
+          36.2266,
+          10
+        ]
+      },
+      "id": "us7000u8s7"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "8 km NE of Murghob, Tajikistan",
+        "time": 1798349616856,
+        "updated": 1798359280040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8s0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8s0&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u8s0",
+        "ids": ",us7000u8s0,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 30,
+        "dmin": 2.158,
+        "rms": 0.5,
+        "gap": 150,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - 8 km NE of Murghob, Tajikistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.042,
+          38.2153,
+          162.435
+        ]
+      },
+      "id": "us7000u8s0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "235 km WSW of Tual, Indonesia",
+        "time": 1798346996998,
+        "updated": 1798348007040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ry",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8ry&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u8ry",
+        "ids": ",us7000u8ry,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 6.682,
+        "rms": 0.89,
+        "gap": 104,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 235 km WSW of Tual, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          130.6849,
+          -6.1334,
+          118.62
+        ]
+      },
+      "id": "us7000u8ry"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.4,
+        "place": "124 km WNW of Ambon, Indonesia",
+        "time": 1798344188377,
+        "updated": 1798431083909,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rs",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8rs&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 5.254,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 449,
+        "net": "us",
+        "code": "7000u8rs",
+        "ids": ",us7000u8rs,",
+        "sources": ",us,",
+        "types": ",ground-failure,losspager,origin,phase-data,shakemap,",
+        "nst": 52,
+        "dmin": 7.689,
+        "rms": 1.05,
+        "gap": 58,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.4 - 124 km WNW of Ambon, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.2231,
+          -3.1129,
+          10
+        ]
+      },
+      "id": "us7000u8rs"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "30 km SE of Cami\u00f1a, Chile",
+        "time": 1798342102772,
+        "updated": 1798383126092,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8rj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8rj&format=geojson",
+        "felt": 3,
+        "cdi": 2.7,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 341,
+        "net": "us",
+        "code": "7000u8rj",
+        "ids": ",us7000u8rj,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 40,
+        "dmin": 0.667,
+        "rms": 1.16,
+        "gap": 86,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 30 km SE of Cami\u00f1a, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -69.1896,
+          -19.471,
+          112.964
+        ]
+      },
+      "id": "us7000u8rj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "115 km E of Sarangani, Philippines",
+        "time": 1798338634799,
+        "updated": 1798342601718,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ra",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8ra&format=geojson",
+        "felt": 1,
+        "cdi": 2.9,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u8ra",
+        "ids": ",us7000u8ra,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 62,
+        "dmin": 1.96,
+        "rms": 1.04,
+        "gap": 94,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 115 km E of Sarangani, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.5033,
+          5.326,
+          96.612
+        ]
+      },
+      "id": "us7000u8ra"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "147 km NNE of Lospalos, Timor Leste",
+        "time": 1798336765597,
+        "updated": 1798349429040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8r8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8r8&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u8r8",
+        "ids": ",us7000u8r8,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 12,
+        "dmin": 6.445,
+        "rms": 0.4,
+        "gap": 172,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 147 km NNE of Lospalos, Timor Leste"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          127.6472,
+          -7.3514,
+          10
+        ]
+      },
+      "id": "us7000u8r8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "8 km W of Colb\u00fan, Chile",
+        "time": 1798332490903,
+        "updated": 1798347191040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8r0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8r0&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8r0",
+        "ids": ",us7000u8r0,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 35,
+        "dmin": 1.066,
+        "rms": 0.58,
+        "gap": 131,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 8 km W of Colb\u00fan, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.495,
+          -35.686,
+          104.18
+        ]
+      },
+      "id": "us7000u8r0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "40 km NNW of Dededo Village, Guam",
+        "time": 1798331340212,
+        "updated": 1798346016040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8qy",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8qy&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8qy",
+        "ids": ",us7000u8qy,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 1.71,
+        "rms": 0.63,
+        "gap": 119,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 40 km NNW of Dededo Village, Guam"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          144.7242,
+          13.8629,
+          188.045
+        ]
+      },
+      "id": "us7000u8qy"
+    }
+  ],
+  "bbox": [
+    -175.087,
+    -60.0381,
+    10,
+    179.699,
+    57.8537,
+    448.032
+  ]
+}
