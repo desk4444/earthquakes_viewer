@@ -1,0 +1,781 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1798553086000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-28&endtime=2026-12-29&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 19
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "29 km SE of Jurm, Afghanistan",
+        "time": 1798494134206,
+        "updated": 1798497523040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u92r",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u92r&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u92r",
+        "ids": ",us7000u92r,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 51,
+        "dmin": 2.896,
+        "rms": 0.65,
+        "gap": 135,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 29 km SE of Jurm, Afghanistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.0243,
+          36.6422,
+          198.71
+        ]
+      },
+      "id": "us7000u92r"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.3,
+        "place": "86 km SSW of Acajutla, El Salvador",
+        "time": 1798487294766,
+        "updated": 1798539414631,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u928",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u928&format=geojson",
+        "felt": 7,
+        "cdi": 3,
+        "mmi": 3.768,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 434,
+        "net": "us",
+        "code": "7000u928",
+        "ids": ",us7000u928,usauto7000u928,",
+        "sources": ",us,usauto,",
+        "types": ",dyfi,internal-moment-tensor,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 92,
+        "dmin": 1.036,
+        "rms": 1.41,
+        "gap": 86,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.3 - 86 km SSW of Acajutla, El Salvador"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.1782,
+          12.8949,
+          26.168
+        ]
+      },
+      "id": "us7000u928"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "153 km NNW of Caluula, Somalia",
+        "time": 1798486101711,
+        "updated": 1798487025040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u921",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u921&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u921",
+        "ids": ",us7000u921,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 43,
+        "dmin": 5.905,
+        "rms": 0.53,
+        "gap": 106,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 153 km NNW of Caluula, Somalia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          50.3283,
+          13.291,
+          10
+        ]
+      },
+      "id": "us7000u921"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "61 km WSW of Ternate, Indonesia",
+        "time": 1798483533494,
+        "updated": 1798486244729,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91t",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u91t&format=geojson",
+        "felt": 1,
+        "cdi": 2.9,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u91t",
+        "ids": ",us7000u91t,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 80,
+        "dmin": 6.637,
+        "rms": 0.69,
+        "gap": 83,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 61 km WSW of Ternate, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.9013,
+          0.5208,
+          64.499
+        ]
+      },
+      "id": "us7000u91t"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "18 km ESE of Jurm, Afghanistan",
+        "time": 1798480027498,
+        "updated": 1798480804040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u91j",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u91j&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u91j",
+        "ids": ",us7000u91j,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 34,
+        "dmin": 2.732,
+        "rms": 1.09,
+        "gap": 82,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 18 km ESE of Jurm, Afghanistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.0275,
+          36.8105,
+          92.231
+        ]
+      },
+      "id": "us7000u91j"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "Fiji region",
+        "time": 1798467923613,
+        "updated": 1798468884040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u90m",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u90m&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u90m",
+        "ids": ",us7000u90m,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 71,
+        "dmin": 4.643,
+        "rms": 0.85,
+        "gap": 102,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - Fiji region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.5066,
+          -21.0791,
+          535.469
+        ]
+      },
+      "id": "us7000u90m"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "87 km SE of Unalaska, Alaska",
+        "time": 1798457279379,
+        "updated": 1798520829734,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u900",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u900&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 2.53,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "7000u900",
+        "ids": ",aka2026zrqvub,us7000u900,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 17,
+        "dmin": 0.794,
+        "rms": 1.03,
+        "gap": 198,
+        "magType": "ml",
+        "type": "earthquake",
+        "title": "M 4.1 - 87 km SE of Unalaska, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -165.5665,
+          53.3349,
+          17.857
+        ]
+      },
+      "id": "us7000u900"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "29 km W of Fry, Greece",
+        "time": 1798457192865,
+        "updated": 1798458228040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zz",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8zz&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u8zz",
+        "ids": ",usauto7000u8zz,us7000u8zz,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,origin,phase-data,",
+        "nst": 69,
+        "dmin": 0.463,
+        "rms": 1.3,
+        "gap": 45,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.0 - 29 km W of Fry, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6019,
+          35.4687,
+          10
+        ]
+      },
+      "id": "us7000u8zz"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "289 km ESE of Attu Station, Alaska",
+        "time": 1798455834130,
+        "updated": 1798520577904,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zy",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8zy&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.094,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u8zy",
+        "ids": ",aka2026zrqavf,us7000u8zy,",
+        "sources": ",ak,us,",
+        "types": ",origin,phase-data,shakemap,",
+        "nst": 51,
+        "dmin": 1.102,
+        "rms": 0.79,
+        "gap": 196,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 289 km ESE of Attu Station, Alaska"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          176.8934,
+          51.5955,
+          10
+        ]
+      },
+      "id": "us7000u8zy"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "37 km WNW of Fry, Greece",
+        "time": 1798453634919,
+        "updated": 1798458097473,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8zv&format=geojson",
+        "felt": 1,
+        "cdi": 2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u8zv",
+        "ids": ",us7000u8zv,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 78,
+        "dmin": 0.495,
+        "rms": 1.26,
+        "gap": 47,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 37 km WNW of Fry, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.5551,
+          35.572,
+          10
+        ]
+      },
+      "id": "us7000u8zv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "122 km E of Kokopo, Papua New Guinea",
+        "time": 1798447447909,
+        "updated": 1798452869040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8zh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8zh&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8zh",
+        "ids": ",us7000u8zh,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 35,
+        "dmin": 6.405,
+        "rms": 0.52,
+        "gap": 161,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 122 km E of Kokopo, Papua New Guinea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          153.3747,
+          -4.3142,
+          130.149
+        ]
+      },
+      "id": "us7000u8zh"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "27 km NNW of Coquimbo, Chile",
+        "time": 1798442465135,
+        "updated": 1798501292057,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8z2&format=geojson",
+        "felt": 3,
+        "cdi": 3.4,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 313,
+        "net": "us",
+        "code": "7000u8z2",
+        "ids": ",us7000u8z2,",
+        "sources": ",us,",
+        "types": ",dyfi,moment-tensor,origin,phase-data,",
+        "nst": 44,
+        "dmin": 0.285,
+        "rms": 0.89,
+        "gap": 137,
+        "magType": "mwr",
+        "type": "earthquake",
+        "title": "M 4.5 - 27 km NNW of Coquimbo, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.4942,
+          -29.7404,
+          50.372
+        ]
+      },
+      "id": "us7000u8z2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.6,
+        "place": "295 km E of Levuka, Fiji",
+        "time": 1798441724591,
+        "updated": 1798528474582,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8z1",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8z1&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 1,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 482,
+        "net": "us",
+        "code": "7000u8z1",
+        "ids": ",usauto7000u8z1,us7000u8z1,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,losspager,origin,phase-data,shakemap,",
+        "nst": 63,
+        "dmin": 3.017,
+        "rms": 0.93,
+        "gap": 42,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.6 - 295 km E of Levuka, Fiji"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -177.8961,
+          -17.9939,
+          618.708
+        ]
+      },
+      "id": "us7000u8z1"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "104 km SW of Puerto Cort\u00e9s, Costa Rica",
+        "time": 1798438145894,
+        "updated": 1798451467040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8yx",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8yx&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8yx",
+        "ids": ",us7000u8yx,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 35,
+        "dmin": 1.349,
+        "rms": 0.85,
+        "gap": 163,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 104 km SW of Puerto Cort\u00e9s, Costa Rica"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -84.2061,
+          8.2981,
+          10
+        ]
+      },
+      "id": "us7000u8yx"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "86 km W of San Antonio de los Cobres, Argentina",
+        "time": 1798426197992,
+        "updated": 1798431060040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8yg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8yg&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u8yg",
+        "ids": ",us7000u8yg,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 28,
+        "dmin": 1.617,
+        "rms": 0.69,
+        "gap": 89,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 86 km W of San Antonio de los Cobres, Argentina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.1706,
+          -24.2844,
+          174.254
+        ]
+      },
+      "id": "us7000u8yg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "171 km SSE of Vilyuchinsk, Russia",
+        "time": 1798424351186,
+        "updated": 1798427895040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8yc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8yc&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u8yc",
+        "ids": ",us7000u8yc,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 21,
+        "dmin": 1.945,
+        "rms": 0.76,
+        "gap": 218,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 171 km SSE of Vilyuchinsk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          159.7549,
+          51.6279,
+          10
+        ]
+      },
+      "id": "us7000u8yc"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "24 km WSW of Apongo, Peru",
+        "time": 1798423839402,
+        "updated": 1798425511040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8y8&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u8y8",
+        "ids": ",us7000u8y8,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 52,
+        "dmin": 3.363,
+        "rms": 0.79,
+        "gap": 128,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 4.6 - 24 km WSW of Apongo, Peru"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.1448,
+          -14.0998,
+          84.579
+        ]
+      },
+      "id": "us7000u8y8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "Chagos Archipelago region",
+        "time": 1798421834901,
+        "updated": 1798423536040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8y2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8y2&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u8y2",
+        "ids": ",us7000u8y2,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 4.231,
+        "rms": 0.72,
+        "gap": 116,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - Chagos Archipelago region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          68.7262,
+          -5.3502,
+          10
+        ]
+      },
+      "id": "us7000u8y2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "27 km W of Fry, Greece",
+        "time": 1798417747949,
+        "updated": 1798423032040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8xk",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8xk&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u8xk",
+        "ids": ",us7000u8xk,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 47,
+        "dmin": 0.459,
+        "rms": 0.66,
+        "gap": 60,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 27 km W of Fry, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6232,
+          35.4133,
+          10
+        ]
+      },
+      "id": "us7000u8xk"
+    }
+  ],
+  "bbox": [
+    -178.5066,
+    -29.7404,
+    10,
+    176.8934,
+    53.3349,
+    618.708
+  ]
+}
