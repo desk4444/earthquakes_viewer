@@ -1,0 +1,621 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1798636568000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-29&endtime=2026-12-30&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 15
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.9,
+        "place": "South Sandwich Islands region",
+        "time": 1798585964433,
+        "updated": 1798587596040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99t",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u99t&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 369,
+        "net": "us",
+        "code": "7000u99t",
+        "ids": ",us7000u99t,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 37,
+        "dmin": 19.842,
+        "rms": 0.54,
+        "gap": 98,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.9 - South Sandwich Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -25.9346,
+          -60.7182,
+          10
+        ]
+      },
+      "id": "us7000u99t"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "248 km NW of Tobelo, Indonesia",
+        "time": 1798584050903,
+        "updated": 1798588079040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u99p",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u99p&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u99p",
+        "ids": ",us7000u99p,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 16.737,
+        "rms": 0.51,
+        "gap": 118,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 248 km NW of Tobelo, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.4474,
+          3.3405,
+          73.396
+        ]
+      },
+      "id": "us7000u99p"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "south of the Fiji Islands",
+        "time": 1798572093938,
+        "updated": 1798574510040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u98q",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u98q&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u98q",
+        "ids": ",us7000u98q,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 37,
+        "dmin": 4.355,
+        "rms": 0.86,
+        "gap": 109,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - south of the Fiji Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -179.0639,
+          -24.9924,
+          424.851
+        ]
+      },
+      "id": "us7000u98q"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "103 km W of Lata, Solomon Islands",
+        "time": 1798563713715,
+        "updated": 1798564931040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u983",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u983&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u983",
+        "ids": ",us7000u983,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 69,
+        "dmin": 4.981,
+        "rms": 0.86,
+        "gap": 63,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - 103 km W of Lata, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          164.8563,
+          -10.6589,
+          77.242
+        ]
+      },
+      "id": "us7000u983"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "Bonin Islands, Japan region",
+        "time": 1798560216896,
+        "updated": 1798563192040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97x",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u97x&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u97x",
+        "ids": ",us7000u97x,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 88,
+        "dmin": 9.349,
+        "rms": 0.67,
+        "gap": 100,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - Bonin Islands, Japan region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.87,
+          27.4162,
+          10
+        ]
+      },
+      "id": "us7000u97x"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "42 km SSE of Shikotan, Russia",
+        "time": 1798556403655,
+        "updated": 1798562279040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97r",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u97r&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u97r",
+        "ids": ",us7000u97r,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 67,
+        "dmin": 3.077,
+        "rms": 0.51,
+        "gap": 184,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 42 km SSE of Shikotan, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          146.8711,
+          43.428,
+          82.313
+        ]
+      },
+      "id": "us7000u97r"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "76 km S of Amahai, Indonesia",
+        "time": 1798552501796,
+        "updated": 1798581827040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97k",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u97k&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "7000u97k",
+        "ids": ",us7000u97k,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 9.018,
+        "rms": 0.79,
+        "gap": 113,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - 76 km S of Amahai, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          128.9282,
+          -4.0357,
+          102.733
+        ]
+      },
+      "id": "us7000u97k"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.3,
+        "place": "48 km E of \u2018Ohonua, Tonga",
+        "time": 1798550261976,
+        "updated": 1798551531040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u97g",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u97g&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 432,
+        "net": "us",
+        "code": "7000u97g",
+        "ids": ",usauto7000u97g,us7000u97g,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,origin,phase-data,",
+        "nst": 36,
+        "dmin": 7.864,
+        "rms": 0.76,
+        "gap": 142,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.3 - 48 km E of \u2018Ohonua, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -174.4942,
+          -21.3759,
+          10
+        ]
+      },
+      "id": "us7000u97g"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "167 km SSW of Severo-Kuril\u2019sk, Russia",
+        "time": 1798534751106,
+        "updated": 1798536700040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96k",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u96k&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u96k",
+        "ids": ",us7000u96k,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 28,
+        "dmin": 4.122,
+        "rms": 0.87,
+        "gap": 193,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 167 km SSW of Severo-Kuril\u2019sk, Russia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          155.5883,
+          49.2113,
+          35
+        ]
+      },
+      "id": "us7000u96k"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "6 km NNW of Cepit\u00e1, Colombia",
+        "time": 1798534221234,
+        "updated": 1798620195113,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u96g",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u96g&format=geojson",
+        "felt": 2,
+        "cdi": 2.5,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u96g",
+        "ids": ",us7000u96g,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 40,
+        "dmin": 0.91,
+        "rms": 1.03,
+        "gap": 133,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 6 km NNW of Cepit\u00e1, Colombia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -72.9947,
+          6.8046,
+          142.952
+        ]
+      },
+      "id": "us7000u96g"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "12 km ESE of Puente Alto, Chile",
+        "time": 1798529605127,
+        "updated": 1798560520063,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95x",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u95x&format=geojson",
+        "felt": 8,
+        "cdi": 3.4,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 301,
+        "net": "us",
+        "code": "7000u95x",
+        "ids": ",us7000u95x,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 44,
+        "dmin": 0.164,
+        "rms": 0.77,
+        "gap": 48,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 12 km ESE of Puente Alto, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.4546,
+          -33.6588,
+          104.349
+        ]
+      },
+      "id": "us7000u95x"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "93 km WNW of Aksu, China",
+        "time": 1798523661787,
+        "updated": 1798619112040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u95d",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u95d&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u95d",
+        "ids": ",us7000u95d,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 42,
+        "dmin": 1.83,
+        "rms": 1.05,
+        "gap": 150,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 93 km WNW of Aksu, China"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.2497,
+          41.5054,
+          10
+        ]
+      },
+      "id": "us7000u95d"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "southern Mid-Atlantic Ridge",
+        "time": 1798519577367,
+        "updated": 1798520575040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u94w",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u94w&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u94w",
+        "ids": ",us7000u94w,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 6.261,
+        "rms": 0.66,
+        "gap": 69,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.0 - southern Mid-Atlantic Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -13.7961,
+          -14.2084,
+          10
+        ]
+      },
+      "id": "us7000u94w"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "Southwest Indian Ridge",
+        "time": 1798506494392,
+        "updated": 1798507526040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u93a",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u93a&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u93a",
+        "ids": ",us7000u93a,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 38,
+        "dmin": 11.826,
+        "rms": 0.85,
+        "gap": 68,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - Southwest Indian Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.3322,
+          -31.2929,
+          10
+        ]
+      },
+      "id": "us7000u93a"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "25 km SE of Khorugh, Tajikistan",
+        "time": 1798502724449,
+        "updated": 1798504091040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u933",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u933&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u933",
+        "ids": ",us7000u933,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 39,
+        "dmin": 2.127,
+        "rms": 0.67,
+        "gap": 80,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 25 km SE of Khorugh, Tajikistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.7786,
+          37.3475,
+          126.696
+        ]
+      },
+      "id": "us7000u933"
+    }
+  ],
+  "bbox": [
+    -179.0639,
+    -60.7182,
+    10,
+    164.8563,
+    49.2113,
+    424.851
+  ]
+}
