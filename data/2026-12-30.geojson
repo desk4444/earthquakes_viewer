@@ -1,0 +1,701 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1798724069000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-30&endtime=2026-12-31&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 17
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4,
+        "place": "110 km NE of B\u0101fq, Iran",
+        "time": 1798666086345,
+        "updated": 1798669526040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fs",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9fs&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 246,
+        "net": "us",
+        "code": "7000u9fs",
+        "ids": ",us7000u9fs,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 29,
+        "dmin": 7.446,
+        "rms": 0.76,
+        "gap": 124,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.0 - 110 km NE of B\u0101fq, Iran"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          56.0779,
+          32.418,
+          10
+        ]
+      },
+      "id": "us7000u9fs"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "central Mid-Atlantic Ridge",
+        "time": 1798665899949,
+        "updated": 1798667630040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9fv&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u9fv",
+        "ids": ",us7000u9fv,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 8.603,
+        "rms": 0.56,
+        "gap": 75,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - central Mid-Atlantic Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -18.1903,
+          -0.1716,
+          10
+        ]
+      },
+      "id": "us7000u9fv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "5 km N of Ahuehuepan, Mexico",
+        "time": 1798663306170,
+        "updated": 1798705406296,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9fb&format=geojson",
+        "felt": 2,
+        "cdi": 2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u9fb",
+        "ids": ",us7000u9fb,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 87,
+        "dmin": 1.014,
+        "rms": 0.73,
+        "gap": 154,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - 5 km N of Ahuehuepan, Mexico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -99.496,
+          18.0594,
+          72.831
+        ]
+      },
+      "id": "us7000u9fb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.4,
+        "place": "62 km NNE of Hihifo, Tonga",
+        "time": 1798662318091,
+        "updated": 1798669849532,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9f6&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": 3.964,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 449,
+        "net": "us",
+        "code": "7000u9f6",
+        "ids": ",usauto7000u9f6,us7000u9f6,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,losspager,origin,phase-data,shakemap,",
+        "nst": 63,
+        "dmin": 2.36,
+        "rms": 0.86,
+        "gap": 54,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.4 - 62 km NNE of Hihifo, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -173.6792,
+          -15.3972,
+          105.919
+        ]
+      },
+      "id": "us7000u9f6"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "South Indian Ocean",
+        "time": 1798660610098,
+        "updated": 1798661714040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9ey&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u9ey",
+        "ids": ",us7000u9ey,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 128,
+        "dmin": 8.364,
+        "rms": 0.67,
+        "gap": 41,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - South Indian Ocean"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.2862,
+          -12.6749,
+          10
+        ]
+      },
+      "id": "us7000u9ey"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "232 km ENE of Neiafu, Tonga",
+        "time": 1798654982959,
+        "updated": 1798657851040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9ec&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u9ec",
+        "ids": ",us7000u9ec,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 18,
+        "dmin": 2.541,
+        "rms": 1.02,
+        "gap": 96,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 232 km ENE of Neiafu, Tonga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -172.0961,
+          -17.577,
+          10
+        ]
+      },
+      "id": "us7000u9ec"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.4,
+        "place": "70 km ENE of San Pedro de Atacama, Chile",
+        "time": 1798651076266,
+        "updated": 1798652863040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9dy",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9dy&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 298,
+        "net": "us",
+        "code": "7000u9dy",
+        "ids": ",us7000u9dy,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 31,
+        "dmin": 0.634,
+        "rms": 0.91,
+        "gap": 78,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.4 - 70 km ENE of San Pedro de Atacama, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.6064,
+          -22.6002,
+          163.865
+        ]
+      },
+      "id": "us7000u9dy"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "28 km S of Palai\u00f3chora, Greece",
+        "time": 1798644418186,
+        "updated": 1798645984040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9df&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u9df",
+        "ids": ",us7000u9df,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 84,
+        "dmin": 1.051,
+        "rms": 0.96,
+        "gap": 73,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 28 km S of Palai\u00f3chora, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.6644,
+          34.9781,
+          52.553
+        ]
+      },
+      "id": "us7000u9df"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "37 km ESE of Khorugh, Tajikistan",
+        "time": 1798640230809,
+        "updated": 1798644114040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9da",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9da&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u9da",
+        "ids": ",us7000u9da,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 38,
+        "dmin": 2.132,
+        "rms": 0.85,
+        "gap": 121,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 37 km ESE of Khorugh, Tajikistan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.94,
+          37.3451,
+          134.629
+        ]
+      },
+      "id": "us7000u9da"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "11 km N of Cortes, Philippines",
+        "time": 1798639867320,
+        "updated": 1798665831684,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9d9&format=geojson",
+        "felt": 2,
+        "cdi": 3.4,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u9d9",
+        "ids": ",us7000u9d9,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 69,
+        "dmin": 2.38,
+        "rms": 0.85,
+        "gap": 82,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 11 km N of Cortes, Philippines"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          126.1867,
+          9.3879,
+          78.414
+        ]
+      },
+      "id": "us7000u9d9"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 6,
+        "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+        "time": 1798636121538,
+        "updated": 1798722879794,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9d2&format=geojson",
+        "felt": 6,
+        "cdi": 2.7,
+        "mmi": 3.863,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 555,
+        "net": "us",
+        "code": "7000u9d2",
+        "ids": ",us7000u9d2,usauto7000u9d2,attqv0ii,",
+        "sources": ",us,usauto,at,",
+        "types": ",dyfi,ground-failure,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 79,
+        "dmin": 1.671,
+        "rms": 1.01,
+        "gap": 39,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 6.0 - 50 km WNW of San Antonio de los Cobres, Argentina"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -66.7402,
+          -23.9806,
+          186.875
+        ]
+      },
+      "id": "us7000u9d2"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "3 km ENE of Sh\u00ebngjin, Albania",
+        "time": 1798626128174,
+        "updated": 1798629252040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9cf",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9cf&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u9cf",
+        "ids": ",us7000u9cf,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 19,
+        "dmin": 0.662,
+        "rms": 0.72,
+        "gap": 145,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 3 km ENE of Sh\u00ebngjin, Albania"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.6341,
+          41.8311,
+          10
+        ]
+      },
+      "id": "us7000u9cf"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "Kermadec Islands region",
+        "time": 1798622993830,
+        "updated": 1798628222040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9c7",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9c7&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "7000u9c7",
+        "ids": ",us7000u9c7,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 25,
+        "dmin": 3.341,
+        "rms": 1.08,
+        "gap": 141,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - Kermadec Islands region"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          179.3274,
+          -31.6097,
+          448.679
+        ]
+      },
+      "id": "us7000u9c7"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.2,
+        "place": "28 km WNW of Fry, Greece",
+        "time": 1798611943532,
+        "updated": 1798618117040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9bj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9bj&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 271,
+        "net": "us",
+        "code": "7000u9bj",
+        "ids": ",us7000u9bj,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 41,
+        "dmin": 0.454,
+        "rms": 1.01,
+        "gap": 64,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.2 - 28 km WNW of Fry, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          26.6123,
+          35.4684,
+          10
+        ]
+      },
+      "id": "us7000u9bj"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "88 km S of Lata, Solomon Islands",
+        "time": 1798604567732,
+        "updated": 1798605520040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9ay&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u9ay",
+        "ids": ",usauto7000u9ay,us7000u9ay,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,origin,phase-data,",
+        "nst": 56,
+        "dmin": 9.077,
+        "rms": 1.09,
+        "gap": 64,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.1 - 88 km S of Lata, Solomon Islands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          165.6935,
+          -11.523,
+          10
+        ]
+      },
+      "id": "us7000u9ay"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5,
+        "place": "West Chile Rise",
+        "time": 1798602490847,
+        "updated": 1798722422040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9an&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 385,
+        "net": "us",
+        "code": "7000u9an",
+        "ids": ",usauto7000u9an,us7000u9an,",
+        "sources": ",usauto,us,",
+        "types": ",internal-moment-tensor,moment-tensor,origin,phase-data,",
+        "nst": 38,
+        "dmin": 10.17,
+        "rms": 0.93,
+        "gap": 222,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.0 - West Chile Rise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.1878,
+          -40.9735,
+          10
+        ]
+      },
+      "id": "us7000u9an"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "13 km SSE of Aomori, Japan",
+        "time": 1798596849215,
+        "updated": 1798618584034,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9ah&format=geojson",
+        "felt": 1,
+        "cdi": 2.2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u9ah",
+        "ids": ",us7000u9ah,usauto7000u9ah,",
+        "sources": ",us,usauto,",
+        "types": ",dyfi,internal-moment-tensor,origin,phase-data,",
+        "nst": 76,
+        "dmin": 0.196,
+        "rms": 1.05,
+        "gap": 85,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 5.1 - 13 km SSE of Aomori, Japan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          140.8193,
+          40.7188,
+          10.321
+        ]
+      },
+      "id": "us7000u9ah"
+    }
+  ],
+  "bbox": [
+    -173.6792,
+    -40.9735,
+    10,
+    179.3274,
+    41.8311,
+    448.679
+  ]
+}
