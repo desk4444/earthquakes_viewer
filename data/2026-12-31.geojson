@@ -1,0 +1,541 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "generated": 1798812111000,
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-31&endtime=2027-01-01&minmagnitude=4",
+    "title": "USGS Earthquakes",
+    "status": 200,
+    "api": "2.9.0",
+    "count": 13
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "48 km SE of Kastr\u00ed, Greece",
+        "time": 1798760913061,
+        "updated": 1798764182040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9pg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9pg&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u9pg",
+        "ids": ",us7000u9pg,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 21,
+        "dmin": 0.762,
+        "rms": 1.33,
+        "gap": 89,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 48 km SE of Kastr\u00ed, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          24.5221,
+          34.5871,
+          10
+        ]
+      },
+      "id": "us7000u9pg"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.8,
+        "place": "92 km SSE of Lakatoro, Vanuatu",
+        "time": 1798757262370,
+        "updated": 1798758929040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9p8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9p8&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 354,
+        "net": "us",
+        "code": "7000u9p8",
+        "ids": ",us7000u9p8,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 27,
+        "dmin": 5.032,
+        "rms": 0.92,
+        "gap": 77,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.8 - 92 km SSE of Lakatoro, Vanuatu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          167.8677,
+          -16.8127,
+          72.812
+        ]
+      },
+      "id": "us7000u9p8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "Carlsberg Ridge",
+        "time": 1798734659550,
+        "updated": 1798807149040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9rm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9rm&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "7000u9rm",
+        "ids": ",us7000u9rm,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 16,
+        "dmin": 6.655,
+        "rms": 0.8,
+        "gap": 192,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - Carlsberg Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          67.665,
+          -2.7367,
+          10
+        ]
+      },
+      "id": "us7000u9rm"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "73 km SW of Lixo\u00fari, Greece",
+        "time": 1798722165928,
+        "updated": 1798723231040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9l8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9l8&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u9l8",
+        "ids": ",us7000u9l8,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 66,
+        "dmin": 1.812,
+        "rms": 1.38,
+        "gap": 102,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 73 km SW of Lixo\u00fari, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.781,
+          37.7929,
+          10
+        ]
+      },
+      "id": "us7000u9l8"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 5.1,
+        "place": "248 km ESE of Biak, Indonesia",
+        "time": 1798717024620,
+        "updated": 1798718220040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9kz",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9kz&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 400,
+        "net": "us",
+        "code": "7000u9kz",
+        "ids": ",us7000u9kz,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 46,
+        "dmin": 2.636,
+        "rms": 0.86,
+        "gap": 70,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 5.1 - 248 km ESE of Biak, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          138.0829,
+          -2.1748,
+          25.572
+        ]
+      },
+      "id": "us7000u9kz"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "127 km NNE of Savannah Bight, Honduras",
+        "time": 1798703262677,
+        "updated": 1798704700040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ke",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9ke&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u9ke",
+        "ids": ",us7000u9ke,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 36,
+        "dmin": 4.007,
+        "rms": 0.58,
+        "gap": 88,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 127 km NNE of Savannah Bight, Honduras"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.2235,
+          17.4359,
+          10
+        ]
+      },
+      "id": "us7000u9ke"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.7,
+        "place": "23 km ESE of Flor de Cacao, Mexico",
+        "time": 1798699459787,
+        "updated": 1798701043944,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9k0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9k0&format=geojson",
+        "felt": 1,
+        "cdi": 2.2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 340,
+        "net": "us",
+        "code": "7000u9k0",
+        "ids": ",us7000u9k0,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 46,
+        "dmin": 1.826,
+        "rms": 0.58,
+        "gap": 117,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.7 - 23 km ESE of Flor de Cacao, Mexico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -90.2528,
+          16.0463,
+          10
+        ]
+      },
+      "id": "us7000u9k0"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.3,
+        "place": "7 km ENE of Palai\u00e1 Ep\u00eddavros, Greece",
+        "time": 1798697134897,
+        "updated": 1798699303040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9jm&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 284,
+        "net": "us",
+        "code": "7000u9jm",
+        "ids": ",us7000u9jm,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 42,
+        "dmin": 1.149,
+        "rms": 0.81,
+        "gap": 94,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.3 - 7 km ENE of Palai\u00e1 Ep\u00eddavros, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          23.2284,
+          37.6731,
+          121.73
+        ]
+      },
+      "id": "us7000u9jm"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "15 km SSW of Meth\u00f3ni, Greece",
+        "time": 1798692578826,
+        "updated": 1798699999040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9jb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9jb&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u9jb",
+        "ids": ",us7000u9jb,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 49,
+        "dmin": 0.539,
+        "rms": 1.22,
+        "gap": 108,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 15 km SSW of Meth\u00f3ni, Greece"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          21.6329,
+          36.693,
+          10
+        ]
+      },
+      "id": "us7000u9jb"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 6,
+        "place": "144 km S of Boyolangu, Indonesia",
+        "time": 1798683420127,
+        "updated": 1798793471499,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9hv&format=geojson",
+        "felt": 53,
+        "cdi": 4.6,
+        "mmi": 0,
+        "alert": "green",
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 578,
+        "net": "us",
+        "code": "7000u9hv",
+        "ids": ",us7000u9hv,usauto7000u9hv,attqw10b,",
+        "sources": ",us,usauto,at,",
+        "types": ",dyfi,internal-moment-tensor,internal-origin,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "nst": 162,
+        "dmin": 6.131,
+        "rms": 0.76,
+        "gap": 17,
+        "magType": "mww",
+        "type": "earthquake",
+        "title": "M 6.0 - 144 km S of Boyolangu, Indonesia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          111.8264,
+          -9.4194,
+          67
+        ]
+      },
+      "id": "us7000u9hv"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.5,
+        "place": "Southwest Indian Ridge",
+        "time": 1798682764773,
+        "updated": 1798684421040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hu",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9hu&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 312,
+        "net": "us",
+        "code": "7000u9hu",
+        "ids": ",us7000u9hu,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 23,
+        "dmin": 11.863,
+        "rms": 0.36,
+        "gap": 91,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.5 - Southwest Indian Ridge"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          58.3831,
+          -31.2906,
+          10
+        ]
+      },
+      "id": "us7000u9hu"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.6,
+        "place": "273 km E of Levuka, Fiji",
+        "time": 1798677372002,
+        "updated": 1798684190040,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9hn&format=geojson",
+        "felt": null,
+        "cdi": null,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 326,
+        "net": "us",
+        "code": "7000u9hn",
+        "ids": ",us7000u9hn,",
+        "sources": ",us,",
+        "types": ",origin,phase-data,",
+        "nst": 33,
+        "dmin": 2.827,
+        "rms": 0.91,
+        "gap": 167,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.6 - 273 km E of Levuka, Fiji"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -178.1052,
+          -17.9585,
+          626.047
+        ]
+      },
+      "id": "us7000u9hn"
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mag": 4.1,
+        "place": "28 km WNW of La Ligua, Chile",
+        "time": 1798676136703,
+        "updated": 1798686045651,
+        "tz": null,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9hi",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9hi&format=geojson",
+        "felt": 1,
+        "cdi": 2,
+        "mmi": null,
+        "alert": null,
+        "status": "reviewed",
+        "tsunami": 0,
+        "sig": 259,
+        "net": "us",
+        "code": "7000u9hi",
+        "ids": ",us7000u9hi,",
+        "sources": ",us,",
+        "types": ",dyfi,origin,phase-data,",
+        "nst": 26,
+        "dmin": 0.56,
+        "rms": 0.89,
+        "gap": 165,
+        "magType": "mb",
+        "type": "earthquake",
+        "title": "M 4.1 - 28 km WNW of La Ligua, Chile"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -71.5172,
+          -32.3645,
+          43.934
+        ]
+      },
+      "id": "us7000u9hi"
+    }
+  ],
+  "bbox": [
+    -178.1052,
+    -32.3645,
+    10,
+    167.8677,
+    37.7929,
+    626.047
+  ]
+}
